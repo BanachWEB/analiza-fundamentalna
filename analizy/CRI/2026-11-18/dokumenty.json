@@ -1,0 +1,3806 @@
+{
+  "wersja_schematu": "1",
+  "ticker": "CRI",
+  "dokumenty": [
+    {
+      "id": "doc-001",
+      "typ": "esef",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/112780a4810f9cb7ba14ab6e34d5305f31bb331a.zip",
+      "opis": "raport roczny ESEF",
+      "pobrano": "2026-11-18T14:42:09.135434Z",
+      "sha256": "d7f915c9b7dd43cce420233fb473bff7ddf7abfad4b1023808393d4cdf979e99",
+      "plik": "d7f915c9b7dd43cc.zip"
+    },
+    {
+      "id": "doc-002",
+      "typ": "esef",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/921ca6737ab067361aeb3de8c0b701ea23636198.zip",
+      "opis": "raport roczny ESEF",
+      "pobrano": "2026-11-18T14:42:10.475373Z",
+      "sha256": "7d10c1024bc279a343679578656dddf46e5d384d8d4d80114869f8504bc177ce",
+      "plik": "7d10c1024bc279a3.zip"
+    },
+    {
+      "id": "doc-003",
+      "typ": "raport_pdf",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/366d06464397c6f4ceb870b4e7d09806225dacb2.pdf",
+      "opis": "raport okresowy PDF",
+      "pobrano": "2026-11-18T14:42:11.419583Z",
+      "sha256": "77bf5624ef7b499f7054c7a508df87406015eae9a866b4292e23b2ab1ec83480",
+      "plik": "77bf5624ef7b499f.pdf"
+    },
+    {
+      "id": "doc-004",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T14:42:39.214151Z",
+      "sha256": "54955dd925349657d5f196f7f79776ac76b6f16ecde1d6ee3816bcf6e018638a",
+      "plik": "54955dd925349657.html"
+    },
+    {
+      "id": "doc-005",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T14:42:40.810699Z",
+      "sha256": "86a7043dc52f3d2d341214e8ad604e2869a6cf9bd1e2bfe00f7dad2d27030a30",
+      "plik": "86a7043dc52f3d2d.html"
+    },
+    {
+      "id": "doc-006",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T14:42:42.224123Z",
+      "sha256": "6151c6fe104fb2bea164982ec1d4bd8f9e771b3a8070b2c353d2b95359b51550",
+      "plik": "6151c6fe104fb2be.html"
+    },
+    {
+      "id": "doc-007",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T14:42:43.789918Z",
+      "sha256": "d6cf5a4b7ceb57c7e9d784a2346e3e047b189c712766d87b0e11adc36eddc432",
+      "plik": "d6cf5a4b7ceb57c7.html"
+    },
+    {
+      "id": "doc-008",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T14:42:45.055555Z",
+      "sha256": "7f27c0a15a9573c1d61228f1c92b5edc730b37b48fe0ebe01c386906c938fa00",
+      "plik": "7f27c0a15a9573c1.html"
+    },
+    {
+      "id": "doc-009",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T14:42:46.433805Z",
+      "sha256": "705f8219999d98c865237f627a800f4d964b56d930515e9e0b5958948ffc5515",
+      "plik": "705f8219999d98c8.html"
+    },
+    {
+      "id": "doc-010",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T14:42:47.835151Z",
+      "sha256": "9b2c0dc9637f12b15264e67db8e3586752771fc38a912dbf6fbe1965fb060e32",
+      "plik": "9b2c0dc9637f12b1.html"
+    },
+    {
+      "id": "doc-011",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T14:42:49.139610Z",
+      "sha256": "c4af09f726e050ced1104841d26660417cc6e1e3ad63f73ba72eb9665849969a",
+      "plik": "c4af09f726e050ce.html"
+    },
+    {
+      "id": "doc-012",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T14:42:50.427935Z",
+      "sha256": "d15453ff43dac05448a849f7d48e48fd0607e2f7d50dfde28042b15927a2fcd7",
+      "plik": "d15453ff43dac054.html"
+    },
+    {
+      "id": "doc-013",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T14:42:51.741652Z",
+      "sha256": "244177ff808715e18eaf9c1188ef5b95d6f9fb594546233935037399ce860eda",
+      "plik": "244177ff808715e1.html"
+    },
+    {
+      "id": "doc-014",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T14:42:53.131643Z",
+      "sha256": "55562ae605cf51f54f6cb92bb215c121794f79b2fc0c30b22419cdb937eb113c",
+      "plik": "55562ae605cf51f5.html"
+    },
+    {
+      "id": "doc-015",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T14:42:54.425657Z",
+      "sha256": "af46c738a001d8f17612c673d1845480df1ca0859cf45e19e577c13e254a8af7",
+      "plik": "af46c738a001d8f1.html"
+    },
+    {
+      "id": "doc-016",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T14:42:55.716884Z",
+      "sha256": "5c290f0bf4bae09de7c0714f50e93a550bb9ef1a51b05bc09bd580c9cbf420b8",
+      "plik": "5c290f0bf4bae09d.html"
+    },
+    {
+      "id": "doc-017",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T14:42:57.033025Z",
+      "sha256": "b2b56df5babbcac9a158ac352671641e9ce116b3fe1e37336aedebfd5c1148a3",
+      "plik": "b2b56df5babbcac9.html"
+    },
+    {
+      "id": "doc-018",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T14:42:58.304778Z",
+      "sha256": "30121fc6f1d26f41eadf3def11be72e7d6af08a05223a10a00bcfa1f3396305e",
+      "plik": "30121fc6f1d26f41.html"
+    },
+    {
+      "id": "doc-019",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T14:42:59.593049Z",
+      "sha256": "5c5139f537df7049c4c43033508bc920eef5bb019b9940d488bda4b2b5f905dc",
+      "plik": "5c5139f537df7049.html"
+    },
+    {
+      "id": "doc-020",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T14:43:00.905292Z",
+      "sha256": "b03a2b06f507257a0a8a9801c11576169347449f169a67552a5f1a7126cf9239",
+      "plik": "b03a2b06f507257a.html"
+    },
+    {
+      "id": "doc-021",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T14:43:02.414424Z",
+      "sha256": "785e16c17a340cb8aedec72221d5c53a503742ab9a884f5aee4bff541db07a65",
+      "plik": "785e16c17a340cb8.html"
+    },
+    {
+      "id": "doc-022",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T14:43:03.866031Z",
+      "sha256": "00f72b4e557bd37f5e897c1b9e49ba5b59983692f3fe21fc7c409857072d8775",
+      "plik": "00f72b4e557bd37f.html"
+    },
+    {
+      "id": "doc-023",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T14:43:05.166787Z",
+      "sha256": "0b6a5d295c6b6d9ae810944c98239e23dd82ccfdf8b6ede1d73267463ba29dad",
+      "plik": "0b6a5d295c6b6d9a.html"
+    },
+    {
+      "id": "doc-024",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T14:43:06.449709Z",
+      "sha256": "065fa25b1552c2beea9585e794f406ead3a19a04629d33e2ef7b01661b6c1692",
+      "plik": "065fa25b1552c2be.html"
+    },
+    {
+      "id": "doc-025",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T14:43:07.727497Z",
+      "sha256": "8af4c65e60853c825d9d09f38254d551a2690f92e9c15b30ad7067fdbae0f604",
+      "plik": "8af4c65e60853c82.html"
+    },
+    {
+      "id": "doc-026",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T14:43:09.036419Z",
+      "sha256": "2f1442869f9273aef10f430c2beb2d426578c3188035fda664bbb5c312b2da80",
+      "plik": "2f1442869f9273ae.html"
+    },
+    {
+      "id": "doc-027",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T14:43:10.393906Z",
+      "sha256": "849c5985a437306a5bf9846988775357d40a1d618f3664bdceaca344b53a6077",
+      "plik": "849c5985a437306a.html"
+    },
+    {
+      "id": "doc-028",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T14:43:11.680349Z",
+      "sha256": "df96db634bbd9a85539e7f49baab3d10db33b6f3c647201bda0cfe005bea2a9c",
+      "plik": "df96db634bbd9a85.html"
+    },
+    {
+      "id": "doc-029",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T14:43:12.978641Z",
+      "sha256": "9a3e09c404e2b960628e64ae0ed5666b12246b99feb90d6b8be5e3514bb58e24",
+      "plik": "9a3e09c404e2b960.html"
+    },
+    {
+      "id": "doc-030",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T14:43:14.251345Z",
+      "sha256": "721daa46ff0ad41e5505700e1d6550dd7c824b3744359582c9007e6b3a6f318a",
+      "plik": "721daa46ff0ad41e.html"
+    },
+    {
+      "id": "doc-031",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T14:43:15.578002Z",
+      "sha256": "84b427e854054b2c07948755a3fed83e1470bd4c3ebb59e74e7b942e80510904",
+      "plik": "84b427e854054b2c.html"
+    },
+    {
+      "id": "doc-032",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T14:43:16.877370Z",
+      "sha256": "c9e132410da6324e0488fdd1b0dba36ca119c3b9203455767d2171bf49eb41c9",
+      "plik": "c9e132410da6324e.html"
+    },
+    {
+      "id": "doc-033",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T14:43:18.163831Z",
+      "sha256": "2cd040e39920c26c0bb858666be928dc008739b495c507407e062022f1cc40b3",
+      "plik": "2cd040e39920c26c.html"
+    },
+    {
+      "id": "doc-034",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T14:43:19.449728Z",
+      "sha256": "92cd560c7f5d1435720e0add18d732715707804a8c6fd02f98d22e87227f53a2",
+      "plik": "92cd560c7f5d1435.html"
+    },
+    {
+      "id": "doc-035",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T14:43:20.632429Z",
+      "sha256": "dbae125b930f538bfb9e6b35baa9fcae0a9e136011ebf62eb8d348c7706ff508",
+      "plik": "dbae125b930f538b.html"
+    },
+    {
+      "id": "doc-036",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T14:43:22.037525Z",
+      "sha256": "c0faa74c5355d2b552c7b0b869e2bc053e85d575f64dfa92cc1c18a2c1aff785",
+      "plik": "c0faa74c5355d2b5.html"
+    },
+    {
+      "id": "doc-037",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T14:43:23.473682Z",
+      "sha256": "3db7dde6c254cf840605685d403b5e8f22a745a8348b4a445f35e6eb806b60a8",
+      "plik": "3db7dde6c254cf84.html"
+    },
+    {
+      "id": "doc-038",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T14:43:24.953952Z",
+      "sha256": "6136057b81132a546654a8f695c873c4d5d7817ac07b3b12c19e6f19c7cc65a6",
+      "plik": "6136057b81132a54.html"
+    },
+    {
+      "id": "doc-039",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T14:43:26.546553Z",
+      "sha256": "f0a5319c09c564f5e93c9f3c050dd5b6b3301888505d348981bc6d40d327d2b2",
+      "plik": "f0a5319c09c564f5.html"
+    },
+    {
+      "id": "doc-040",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T14:43:27.974049Z",
+      "sha256": "3092428ee97cf68faa0229bc30117b04c5d7ae2b3696358f4f7b7e34c20d5dd4",
+      "plik": "3092428ee97cf68f.html"
+    },
+    {
+      "id": "doc-041",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T14:43:29.374187Z",
+      "sha256": "77a8f299c78d6596756ff53f774b19d83beae230ac4a55f66c8a75f4a2c66171",
+      "plik": "77a8f299c78d6596.html"
+    },
+    {
+      "id": "doc-042",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T14:43:30.765020Z",
+      "sha256": "cbb006b772efee5219344e14033faee30cdae2f14ba1d7acc1b5b9d3d657b224",
+      "plik": "cbb006b772efee52.html"
+    },
+    {
+      "id": "doc-043",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T14:43:32.158448Z",
+      "sha256": "c9bc21acaffe0a42ce098cbb4fc5c1331433ebd0a3ce03bfeabd0131d5569194",
+      "plik": "c9bc21acaffe0a42.html"
+    },
+    {
+      "id": "doc-044",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T14:43:33.546521Z",
+      "sha256": "90b30139328990248fa973dee059d072cbe26c2736ba08f07b61eb2a19391472",
+      "plik": "90b3013932899024.html"
+    },
+    {
+      "id": "doc-045",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T14:43:34.966645Z",
+      "sha256": "9eadbf91009e11821091b5a906b0f698ec7d101f7181d6da776c95029a42aaaa",
+      "plik": "9eadbf91009e1182.html"
+    },
+    {
+      "id": "doc-046",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T14:43:36.341527Z",
+      "sha256": "3c228d133e2bde61ff1caf0588ed07435bccff7144508e849b1c80a24813b5c6",
+      "plik": "3c228d133e2bde61.html"
+    },
+    {
+      "id": "doc-047",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T14:43:37.772448Z",
+      "sha256": "e52c0bd1358fb3951e3991eea5c711b319609f6d37428c0cafcc8658c1cab408",
+      "plik": "e52c0bd1358fb395.html"
+    },
+    {
+      "id": "doc-048",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T14:43:39.240261Z",
+      "sha256": "a3c7b07da214ac553812fcb1dbb49fee63b6b77459707af56abe10f3db48f47b",
+      "plik": "a3c7b07da214ac55.html"
+    },
+    {
+      "id": "doc-049",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T14:43:40.714060Z",
+      "sha256": "6b13dddf99a7ac49fcdf879601f40a1240c973a94752f9090ccf3380cbf8c091",
+      "plik": "6b13dddf99a7ac49.html"
+    },
+    {
+      "id": "doc-050",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T14:43:42.077156Z",
+      "sha256": "0a08b4d9fba250ee0db711c388c4a26a4d23e43048ddf482b1ad7577c61fbce2",
+      "plik": "0a08b4d9fba250ee.html"
+    },
+    {
+      "id": "doc-051",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T14:43:43.443977Z",
+      "sha256": "490bb2ad7f4cc7748ed58d885d73bf40849d93b84a231573e0b4f51250c1820e",
+      "plik": "490bb2ad7f4cc774.html"
+    },
+    {
+      "id": "doc-052",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T14:43:44.910583Z",
+      "sha256": "7c2d877896008c33cde2cc3dceec8d5b8579f5231bd265e517ccbe66dc55484a",
+      "plik": "7c2d877896008c33.html"
+    },
+    {
+      "id": "doc-053",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T14:43:46.381635Z",
+      "sha256": "f40eb1015657bb30562904eb1209fa21c6c38d4c5ad6412981e34693fe65772e",
+      "plik": "f40eb1015657bb30.html"
+    },
+    {
+      "id": "doc-054",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T14:43:47.784641Z",
+      "sha256": "6110ba5fb72a709a9afe3ae20351d835e8915181eaf301f1e568bf709ff3a7e0",
+      "plik": "6110ba5fb72a709a.html"
+    },
+    {
+      "id": "doc-055",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T14:43:49.163437Z",
+      "sha256": "184e5d0259b0f895fcf6bbaae78061c318af4b6db5a7737cfbaabc97fd228a25",
+      "plik": "184e5d0259b0f895.html"
+    },
+    {
+      "id": "doc-056",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T14:43:50.664987Z",
+      "sha256": "74149ece0e70ec752c289fa95f4c78369a243cb3b383bc4a1ba123fae3ecdb67",
+      "plik": "74149ece0e70ec75.html"
+    },
+    {
+      "id": "doc-057",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T14:43:52.042912Z",
+      "sha256": "b622f354e473c10361695e7e66fc2219f27573480eadfbb5e924cc36740b6e6f",
+      "plik": "b622f354e473c103.html"
+    },
+    {
+      "id": "doc-058",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T14:43:53.628116Z",
+      "sha256": "8fdaada368ab452c84885caec38155498baf3d9787515ba63c1b7760e9ff2060",
+      "plik": "8fdaada368ab452c.html"
+    },
+    {
+      "id": "doc-059",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T14:43:55.021408Z",
+      "sha256": "e02ea9020b7be8fc1882bd95d5d641594b6f02231dbb92d7c864c90bb2bb402b",
+      "plik": "e02ea9020b7be8fc.html"
+    },
+    {
+      "id": "doc-060",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T14:43:56.429039Z",
+      "sha256": "d67803835bf5775e05e3f1491fde337549e3330a037e323273ec06473a47e4ea",
+      "plik": "d67803835bf5775e.html"
+    },
+    {
+      "id": "doc-061",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T14:43:57.835854Z",
+      "sha256": "ff79727b13d632b4ff15dd782349f980704da1411a05e9fb7ef700d9a1c47827",
+      "plik": "ff79727b13d632b4.html"
+    },
+    {
+      "id": "doc-062",
+      "typ": "strona",
+      "zrodlo": "Damodaran Online",
+      "adres": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/betaemerg.xls",
+      "opis": "bety branżowe",
+      "pobrano": "2026-11-18T14:43:58.119777Z",
+      "sha256": "9ae04d9565657126266bf0877cefeedb52df02c21c70ba1d70e27ce4249b719d",
+      "plik": "9ae04d9565657126.xls"
+    },
+    {
+      "id": "doc-063",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T14:44:16.377649Z",
+      "sha256": "fb2e6ae967249b7ff8ad752b6b43ab398bbb366ee97984bbc38329d59ec3b57e",
+      "plik": "fb2e6ae967249b7f.html"
+    },
+    {
+      "id": "doc-064",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T14:44:17.780178Z",
+      "sha256": "524c769959a49a529e35b065d22b1ee7ef62929a556359c903e9bdc97467fbcc",
+      "plik": "524c769959a49a52.html"
+    },
+    {
+      "id": "doc-065",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T14:44:19.182686Z",
+      "sha256": "caa66bac326f872eb440c455c142bb25a04cd7d2eb8d36a87f560b57a47395d3",
+      "plik": "caa66bac326f872e.html"
+    },
+    {
+      "id": "doc-066",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T14:44:20.692349Z",
+      "sha256": "daf77f5f755b3f4c515fbb3585e4f5863308d207b42c5bd84204e171e5fb149a",
+      "plik": "daf77f5f755b3f4c.html"
+    },
+    {
+      "id": "doc-067",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T14:44:21.854604Z",
+      "sha256": "57131c3ca801fd4c0bf5cbb02eeddf474369e4ee6ce89fdf54f580f59ec3700c",
+      "plik": "57131c3ca801fd4c.html"
+    },
+    {
+      "id": "doc-068",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T14:44:23.305151Z",
+      "sha256": "aaa3fb2b64c755a90e2fc29f225edb158911300e2d853f024eb55173aa683fe7",
+      "plik": "aaa3fb2b64c755a9.html"
+    },
+    {
+      "id": "doc-069",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T14:44:24.639857Z",
+      "sha256": "7bae61d61a97475bc726ef2aff3387d6803715eca2031bd9fbdbec72aae9addf",
+      "plik": "7bae61d61a97475b.html"
+    },
+    {
+      "id": "doc-070",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T14:44:25.965537Z",
+      "sha256": "9c3378820bbd1878343e2915a956ee23fe87771f60b883a476ef9ca1ae60ff9d",
+      "plik": "9c3378820bbd1878.html"
+    },
+    {
+      "id": "doc-071",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T14:44:27.271734Z",
+      "sha256": "722e4600754db6999283c15945508ae918fdd5cd94097866a111dee4a077758f",
+      "plik": "722e4600754db699.html"
+    },
+    {
+      "id": "doc-072",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T14:44:28.994042Z",
+      "sha256": "ced730a6bd72698c09058af9b1cba1583e996d75932e93438b199bbee90e4822",
+      "plik": "ced730a6bd72698c.html"
+    },
+    {
+      "id": "doc-073",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T14:44:30.297376Z",
+      "sha256": "c6152b02723a09447672848fddb374718852c4b9aad58850bbddf99cba10029f",
+      "plik": "c6152b02723a0944.html"
+    },
+    {
+      "id": "doc-074",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T14:44:31.609025Z",
+      "sha256": "16f58c34210404e03b28815fcdf1e9626beb5d6dc9bd007e6a59472f0e99bdf2",
+      "plik": "16f58c34210404e0.html"
+    },
+    {
+      "id": "doc-075",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T14:44:33.027136Z",
+      "sha256": "4efdf57ce17354a9838a9bfd80c51e37792494366f579f4b74d52538fc24076e",
+      "plik": "4efdf57ce17354a9.html"
+    },
+    {
+      "id": "doc-076",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T14:44:34.411001Z",
+      "sha256": "2a0b005fbce53a75adbcd7ed8eb59fe4592fa68bcf9511d2f61425d52d0577d2",
+      "plik": "2a0b005fbce53a75.html"
+    },
+    {
+      "id": "doc-077",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T14:44:35.861984Z",
+      "sha256": "93717eea3bddb64da375fd99699cc261bfc72b0e0d3422b189589333d623996c",
+      "plik": "93717eea3bddb64d.html"
+    },
+    {
+      "id": "doc-078",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T14:44:37.146818Z",
+      "sha256": "b25d64f924649d5e532773c830e0758fabf5849d870b97f5b07a72b7c0b336fb",
+      "plik": "b25d64f924649d5e.html"
+    },
+    {
+      "id": "doc-079",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T14:44:38.447256Z",
+      "sha256": "5f9cbead7d8da2bc572c8a8dd046a02bdf28c6b01f49daa1c6ef61be1e4ec0b8",
+      "plik": "5f9cbead7d8da2bc.html"
+    },
+    {
+      "id": "doc-080",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T14:44:39.814987Z",
+      "sha256": "e06633f03df512664a78937810d9e17eb8cc263384cbc992adcb0451045e1356",
+      "plik": "e06633f03df51266.html"
+    },
+    {
+      "id": "doc-081",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T14:44:40.990050Z",
+      "sha256": "3f64bcf929b2f2bdc251892de5467188bc995cff124e0be7dbcbd8f6c6f56684",
+      "plik": "3f64bcf929b2f2bd.html"
+    },
+    {
+      "id": "doc-082",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T14:44:42.139546Z",
+      "sha256": "8ebda767f624d47c1699f5901a59947d4d421bc34ab966f98db3b7f7ce03ed85",
+      "plik": "8ebda767f624d47c.html"
+    },
+    {
+      "id": "doc-083",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T14:44:43.292577Z",
+      "sha256": "3c9d006302117c0bae39bf6b75390c8d98008e9a8bc49d74509b87dbaccb2aa0",
+      "plik": "3c9d006302117c0b.html"
+    },
+    {
+      "id": "doc-084",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T14:44:44.570898Z",
+      "sha256": "fcc81d9f36a41def94aee0e0332029d9e47b947d9e21505678fded4722dc7809",
+      "plik": "fcc81d9f36a41def.html"
+    },
+    {
+      "id": "doc-085",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T14:44:45.891502Z",
+      "sha256": "a18c98595bbe5af5f4c2729dd13f97535f65bb5baa8f716f9689e2fb43a094a0",
+      "plik": "a18c98595bbe5af5.html"
+    },
+    {
+      "id": "doc-086",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T14:44:47.284061Z",
+      "sha256": "14edd1c5278e9cc734b8f580fbe9f9da6ade628e7ac8d97497e917dee4dfe96f",
+      "plik": "14edd1c5278e9cc7.html"
+    },
+    {
+      "id": "doc-087",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T14:44:48.566231Z",
+      "sha256": "1b9cd47ddb3a59c67ce0540c6aaece611f6abbafedfc66fcc287d39ff8a37464",
+      "plik": "1b9cd47ddb3a59c6.html"
+    },
+    {
+      "id": "doc-088",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T14:44:49.829095Z",
+      "sha256": "ca49276f038eb4f4e01c13816384946f33c328bd43cb89a3d4f064652eca8fd5",
+      "plik": "ca49276f038eb4f4.html"
+    },
+    {
+      "id": "doc-089",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T14:44:51.165515Z",
+      "sha256": "1022953b40f266adee8ff2ad34b0fb5996f3c497207668dfa194c79d4da21cc9",
+      "plik": "1022953b40f266ad.html"
+    },
+    {
+      "id": "doc-090",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T14:44:52.435071Z",
+      "sha256": "8a62e237196c5c7716d9e199419fc5d9b0618630081b44d46076316946e243db",
+      "plik": "8a62e237196c5c77.html"
+    },
+    {
+      "id": "doc-091",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T14:44:53.734335Z",
+      "sha256": "3cc8041c4a909f830a4257caec989d7aa098a66bc86f37efa5c8bc4eaa15cc5e",
+      "plik": "3cc8041c4a909f83.html"
+    },
+    {
+      "id": "doc-092",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T14:44:55.021348Z",
+      "sha256": "7fc8cd47027fccbe7dd09834eefabb6901b73a1bc6be354e95dc2517ae01056e",
+      "plik": "7fc8cd47027fccbe.html"
+    },
+    {
+      "id": "doc-093",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T14:44:56.313553Z",
+      "sha256": "5956e5ec602e2fae92ef3e2212aecddb84285170253f4a1ab4747c46cf535075",
+      "plik": "5956e5ec602e2fae.html"
+    },
+    {
+      "id": "doc-094",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T14:44:57.595428Z",
+      "sha256": "6445547ccd2c28d8ec984f50f83aeb1a9b6ad4b1acb61674e5875bf8711933ae",
+      "plik": "6445547ccd2c28d8.html"
+    },
+    {
+      "id": "doc-095",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T14:44:58.745794Z",
+      "sha256": "004bdc2c836fbbbcea78e28e3b0b72d9da0e1fcf98a5926922f8c805ea14d2fa",
+      "plik": "004bdc2c836fbbbc.html"
+    },
+    {
+      "id": "doc-096",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T14:44:59.897896Z",
+      "sha256": "4c518ac7a5c9ac89bf0cb554cdc605f09ca673c185156e87aab5310f83f0ad49",
+      "plik": "4c518ac7a5c9ac89.html"
+    },
+    {
+      "id": "doc-097",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T14:45:01.058262Z",
+      "sha256": "fb7b72f8d1c25d4a683ab9fac51850b5a0eddcf310882c78d06a89304cd0a1f8",
+      "plik": "fb7b72f8d1c25d4a.html"
+    },
+    {
+      "id": "doc-098",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T14:45:02.235367Z",
+      "sha256": "e7725abb18898a2327bd86528329160d5cc3969a4b9834a13ea53e56bea4988f",
+      "plik": "e7725abb18898a23.html"
+    },
+    {
+      "id": "doc-099",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T14:45:03.441639Z",
+      "sha256": "f0adf2e25ccd5de7118ce82471ade7157d7c5421168b5cfd90b7c834892600dc",
+      "plik": "f0adf2e25ccd5de7.html"
+    },
+    {
+      "id": "doc-100",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T14:45:04.898892Z",
+      "sha256": "0fa9f52d8cf07f446e8086a0c2392e20d182b0e8ee4b95fafaf251ca109e82a3",
+      "plik": "0fa9f52d8cf07f44.html"
+    },
+    {
+      "id": "doc-101",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T14:45:06.287109Z",
+      "sha256": "8f022fb00038ad904beaf29a2d361dee8dd4dabc15dd44c04a7a957e118fc333",
+      "plik": "8f022fb00038ad90.html"
+    },
+    {
+      "id": "doc-102",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T14:45:07.779111Z",
+      "sha256": "f1ea8afc82a631d1fc2027d1be5f1a15cac2ee4bd58651d26b1dbebbdcc9838b",
+      "plik": "f1ea8afc82a631d1.html"
+    },
+    {
+      "id": "doc-103",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T14:45:09.592270Z",
+      "sha256": "37f9f020ae83789fd15047ad8c8c03950dcfb40cd4aec8b9c20d232c4c3de9db",
+      "plik": "37f9f020ae83789f.html"
+    },
+    {
+      "id": "doc-104",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T14:45:11.235165Z",
+      "sha256": "241c4776f3d6ba9b110517cfb14ead2e7244f637574b27d0b2f2dec8e179ee08",
+      "plik": "241c4776f3d6ba9b.html"
+    },
+    {
+      "id": "doc-105",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T14:45:12.832668Z",
+      "sha256": "63ca102e7a6eabb5a18ceca1eedb5764fb5ec763f7c3c040254acf8a0e124fab",
+      "plik": "63ca102e7a6eabb5.html"
+    },
+    {
+      "id": "doc-106",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T14:45:14.218184Z",
+      "sha256": "ed49eb5a2a548a23c3ed399782c331e35bdd795075e7b94195d63688c6e2b4cc",
+      "plik": "ed49eb5a2a548a23.html"
+    },
+    {
+      "id": "doc-107",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T14:45:15.620104Z",
+      "sha256": "1f218ca189c4f180df760224ce29c92f5e00ac40c160bc3b196856d8cc60484f",
+      "plik": "1f218ca189c4f180.html"
+    },
+    {
+      "id": "doc-108",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T14:45:17.054890Z",
+      "sha256": "991d6ab4da15d6355660ce1384978c70e378ca78a3d9a3eb7a070bf823ebd250",
+      "plik": "991d6ab4da15d635.html"
+    },
+    {
+      "id": "doc-109",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T14:45:18.555197Z",
+      "sha256": "e9fb045d96c5a0189dd3f23a0b7fc61f59caa47735cceb1491f68741792575e0",
+      "plik": "e9fb045d96c5a018.html"
+    },
+    {
+      "id": "doc-110",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T14:45:20.221977Z",
+      "sha256": "d93461ab35bd8310a61c085132dfb5c69675a9a7e888df1a17f63ea61768f8cd",
+      "plik": "d93461ab35bd8310.html"
+    },
+    {
+      "id": "doc-111",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T14:45:21.730147Z",
+      "sha256": "d6950ab7f1a16d09e98e8a7394363aa417e9014cc7aafd8d6941900822cafaab",
+      "plik": "d6950ab7f1a16d09.html"
+    },
+    {
+      "id": "doc-112",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T14:45:23.106821Z",
+      "sha256": "989f6ccb78214348b460d8604d039c1f4e810900ef6b49d29b37dfc5fe5b4d3d",
+      "plik": "989f6ccb78214348.html"
+    },
+    {
+      "id": "doc-113",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T14:45:24.517164Z",
+      "sha256": "adeed33b1e7c04bbdf363fb6aa3226991438e197015c31229a94878be1be662a",
+      "plik": "adeed33b1e7c04bb.html"
+    },
+    {
+      "id": "doc-114",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T14:45:25.909939Z",
+      "sha256": "1ce9eeae8d08282901ea95f1403db7eb3d2e8a44b3c2b354b43d3138c4724bcc",
+      "plik": "1ce9eeae8d082829.html"
+    },
+    {
+      "id": "doc-115",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T14:45:27.296161Z",
+      "sha256": "9137b133f2d5986fdae033de0ab502857a6adc99cef56dcad4af1ce0d1a53cab",
+      "plik": "9137b133f2d5986f.html"
+    },
+    {
+      "id": "doc-116",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T14:45:28.692901Z",
+      "sha256": "6e44c97d547f848664b50d43177e32d196b999a2aa550a4e2dea47b2bc907b00",
+      "plik": "6e44c97d547f8486.html"
+    },
+    {
+      "id": "doc-117",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T14:45:30.153761Z",
+      "sha256": "fc9d1dc348e80480eb5f4baffd3432fbbd8957d48e98104dc9311d34c0173585",
+      "plik": "fc9d1dc348e80480.html"
+    },
+    {
+      "id": "doc-118",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T14:45:31.539426Z",
+      "sha256": "1669cb9c8412e3612ef6ec6eadf0f76788e4a1f039af171d21238f3de5a43cff",
+      "plik": "1669cb9c8412e361.html"
+    },
+    {
+      "id": "doc-119",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T14:45:32.985712Z",
+      "sha256": "8c864584f52f6049e6728f740a95c588c6e24dba278d53afe844d4317c289ffa",
+      "plik": "8c864584f52f6049.html"
+    },
+    {
+      "id": "doc-120",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T14:45:34.347085Z",
+      "sha256": "2f8d1da2fa0ca7b0fe12d761045c04e80417996d962eddf695440348e4dcfbbc",
+      "plik": "2f8d1da2fa0ca7b0.html"
+    },
+    {
+      "id": "doc-121",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania/CRI",
+      "opis": "notowania (liczba akcji)",
+      "pobrano": "2026-11-18T14:45:35.490179Z",
+      "sha256": "6956d9c29101f254c762a8f3e7ccc48f24cc995c6b578da06de67d96402755e9",
+      "plik": "6956d9c29101f254.html"
+    },
+    {
+      "id": "doc-122",
+      "typ": "strona",
+      "zrodlo": "Damodaran (NYU Stern)",
+      "adres": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+      "opis": "premie za ryzyko krajów",
+      "pobrano": "2026-11-18T14:45:35.746166Z",
+      "sha256": "ea30d57fc0858072c520930e2e5b8a5e5affdce81f7f2e1f9054efab79959dbc",
+      "plik": "ea30d57fc0858072.html"
+    },
+    {
+      "id": "doc-123",
+      "typ": "strona",
+      "zrodlo": "Strefa Inwestorów",
+      "adres": "https://strefainwestorow.pl/wiadomosci/20261118/rentownosci-obligacji-wybranych-panstw-tabela",
+      "opis": "rentowności obligacji",
+      "pobrano": "2026-11-18T14:45:37.247017Z",
+      "sha256": "f0f4d922035f37401cd7424b0bae8ec870209e29d833acba032b98170b06474a",
+      "plik": "f0f4d922035f3740.html"
+    },
+    {
+      "id": "doc-124",
+      "typ": "strona",
+      "zrodlo": "Yahoo Finance",
+      "adres": "https://query1.finance.yahoo.com/v8/finance/chart/CRI.WA?range=5y&interval=1d",
+      "opis": "kurs (kontrola)",
+      "pobrano": "2026-11-18T14:45:53.033444Z",
+      "sha256": "541d20fd39cd486484095246ac01f597658a7ff4a148e57124f3e0951cd8d842",
+      "plik": "541d20fd39cd4864.json"
+    },
+    {
+      "id": "doc-125",
+      "typ": "strona",
+      "zrodlo": "FRED (St. Louis Fed)",
+      "adres": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPDEF",
+      "opis": "deflator PKB USA (GDPDEF)",
+      "pobrano": "2026-11-18T14:45:53.287264Z",
+      "sha256": "30bb0472781765e94efbbeaf63f0056106c5ff3786f6713485d3daff182b6010",
+      "plik": "30bb0472781765e9.csv"
+    },
+    {
+      "id": "doc-126",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2019-12-21/2019-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2019-12-31",
+      "pobrano": "2026-11-18T14:45:53.953510Z",
+      "sha256": "72b0caf0ae1e30e38c2f65017e617703a38aa0b3c8822e748c09ea0ceb38f301",
+      "plik": "72b0caf0ae1e30e3.json"
+    },
+    {
+      "id": "doc-127",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2020-12-21/2020-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2020-12-31",
+      "pobrano": "2026-11-18T14:45:55.016489Z",
+      "sha256": "cc9d17c3a567094b8f5b364150a51a67fd930dcda92b5bf79ed1c6502ab2158b",
+      "plik": "cc9d17c3a567094b.json"
+    },
+    {
+      "id": "doc-128",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2021-12-21/2021-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2021-12-31",
+      "pobrano": "2026-11-18T14:45:56.107373Z",
+      "sha256": "ead27cc218a4eeca67df914b0f729c170079a1fcb5942fef16c4e8253f851d23",
+      "plik": "ead27cc218a4eeca.json"
+    },
+    {
+      "id": "doc-129",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2022-12-21/2022-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2022-12-31",
+      "pobrano": "2026-11-18T14:45:57.216664Z",
+      "sha256": "0e798a08630af39b5602631c353dee9cee467af6dad69161121d70789167c25d",
+      "plik": "0e798a08630af39b.json"
+    },
+    {
+      "id": "doc-130",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2023-12-21/2023-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2023-12-31",
+      "pobrano": "2026-11-18T14:45:58.359440Z",
+      "sha256": "2ff587d8b8b858949ed466d99abca52b5a2d07f462df61ea6a5a9d69fb89cff3",
+      "plik": "2ff587d8b8b85894.json"
+    },
+    {
+      "id": "doc-131",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2024-12-21/2024-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2024-12-31",
+      "pobrano": "2026-11-18T14:45:59.295338Z",
+      "sha256": "b497316b4f16e604d45ed651dae903650aeb31a9760019da93a6916cc5af2462",
+      "plik": "b497316b4f16e604.json"
+    },
+    {
+      "id": "doc-132",
+      "typ": "strona",
+      "zrodlo": "NBP",
+      "adres": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2025-12-21/2025-12-31/?format=json",
+      "opis": "kurs średni USD (tabela A) do 2025-12-31",
+      "pobrano": "2026-11-18T14:46:00.311055Z",
+      "sha256": "56343c3d714c57d215f413ed6927cdb71ecd1254fa471a903d58a614508d92a4",
+      "plik": "56343c3d714c57d2.json"
+    },
+    {
+      "id": "doc-133",
+      "typ": "inny",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/95e95ee032412e3f561449cf2ff58802ec3f1cbc.zip",
+      "opis": "sprawozdanie zarządu z działalności za 2025 (ESEF XHTML)",
+      "pobrano": "2026-11-18T14:47:16.367498Z",
+      "sha256": "94dacf6859d9dbca0780e16dd8d32bc66c4461277c4a22d9ad6ad034424b093d",
+      "plik": "94dacf6859d9dbca.zip"
+    },
+    {
+      "id": "doc-134",
+      "typ": "inny",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/bff33109f4b0889476acc5c502fe089d9cbf16d9.zip",
+      "opis": "sprawozdanie biegłego rewidenta z badania SF za 2025",
+      "pobrano": "2026-11-18T14:47:17.001737Z",
+      "sha256": "6f0636bed135a1261cc51fdb8974db1166b24aceb5718ec5f55d778495487fb3",
+      "plik": "6f0636bed135a126.zip"
+    },
+    {
+      "id": "doc-135",
+      "typ": "raport_pdf",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/6cf891676111b7d591f85a82ae9ef0b832899160.pdf",
+      "opis": "raport biegłego z przeglądu SF za I półrocze 2026",
+      "pobrano": "2026-11-18T14:47:17.734119Z",
+      "sha256": "95a42809e23c03e9ec4f23d001a40b64b6b67245392a67f0e3780ae64ef06a4c",
+      "plik": "95a42809e23c03e9.pdf"
+    },
+    {
+      "id": "doc-136",
+      "typ": "inny",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/4430aaa082faaca2c21b5026ddf53cda65774f77.zip",
+      "opis": "sprawozdanie zarządu z działalności za 2024 (ESEF XHTML)",
+      "pobrano": "2026-11-18T14:47:18.888674Z",
+      "sha256": "6c216e28961d385e1fef9121532d9587f1d5f105820b9915c3e3bfa2621967ac",
+      "plik": "6c216e28961d385e.zip"
+    },
+    {
+      "id": "doc-137",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/aktualnosci/creotech-instruments-oglasza-strategie-rozwoju-do-2029-roku-wspierana-planowana-emisja-w-wysokosci-okolo-100-mln-eur",
+      "opis": "komunikat: strategia do 2029 i planowana emisja",
+      "pobrano": "2026-11-18T14:47:20.063897Z",
+      "sha256": "0f4077df6270ba44abe41b106cd50e4ca3dfe7001cf2a928832a52a9904b0dd2",
+      "plik": "0f4077df6270ba44.html"
+    },
+    {
+      "id": "doc-138",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/aktualnosci/creotech-instruments-z-blisko-34-wzrostem-przychodow-z-dzialalnosci-kontynuowanej-w-i-polroczu-2026",
+      "opis": "komunikat: wyniki I półrocza 2026",
+      "pobrano": "2026-11-18T14:47:20.943941Z",
+      "sha256": "89779c76c8d8399c280ec2100fc0be9906ec38fafbf48881291402ac8ae6cfc3",
+      "plik": "89779c76c8d8399c.html"
+    },
+    {
+      "id": "doc-139",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T14:52:43.663239Z",
+      "sha256": "993001e73e3bf3ec8818b754a797a3f57814c2b189a0a2402519b18473202866",
+      "plik": "993001e73e3bf3ec.html"
+    },
+    {
+      "id": "doc-140",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T14:52:45.185112Z",
+      "sha256": "da33b89013df1e2ca6bb6bc8bbb45362f223b8ea81c7f3c39b9a4bb475fad146",
+      "plik": "da33b89013df1e2c.html"
+    },
+    {
+      "id": "doc-141",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T14:52:46.637996Z",
+      "sha256": "4e866f928d29cb7a857e0755c2a45612389257d4ef9c540f552ebddb63598dbd",
+      "plik": "4e866f928d29cb7a.html"
+    },
+    {
+      "id": "doc-142",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T14:52:48.197998Z",
+      "sha256": "c56bcd07688997ca98dfa69600025db3d041d2edea3ff4bfcc3f8a8b2beaf792",
+      "plik": "c56bcd07688997ca.html"
+    },
+    {
+      "id": "doc-143",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T14:52:49.487029Z",
+      "sha256": "72983822f56215a8b6d41e9de19bef4a2f90406d3f72ba9421f2a4152964e2c5",
+      "plik": "72983822f56215a8.html"
+    },
+    {
+      "id": "doc-144",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T14:52:50.879974Z",
+      "sha256": "d55902fd6c96ec50549fb15c5b2f768123b90a83231b581dc4c7072bbc0d84a0",
+      "plik": "d55902fd6c96ec50.html"
+    },
+    {
+      "id": "doc-145",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T14:53:31.903407Z",
+      "sha256": "c75cde77529a23369992f49c2d861052b3ca89fe76915b4269c158cb0886fe61",
+      "plik": "c75cde77529a2336.html"
+    },
+    {
+      "id": "doc-146",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T14:53:33.202063Z",
+      "sha256": "0df76f7279c48321add608405b6efc27718ef23bedafdc1c3036212b80e8aae0",
+      "plik": "0df76f7279c48321.html"
+    },
+    {
+      "id": "doc-147",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T14:53:34.462585Z",
+      "sha256": "578ea2f7205e267dc91d6863f14bf98c7c129798419081430e92cec544b15794",
+      "plik": "578ea2f7205e267d.html"
+    },
+    {
+      "id": "doc-148",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T14:53:35.745953Z",
+      "sha256": "e0a43d2bb0b653bf08dc46f7a3e67965c582b134a8d18294838185051a32e983",
+      "plik": "e0a43d2bb0b653bf.html"
+    },
+    {
+      "id": "doc-149",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T14:53:37.033826Z",
+      "sha256": "eb5fd07c71d3a851bf2e3ce392fcfc6ca6b9f634860fe36bc67989e2d73b8fe7",
+      "plik": "eb5fd07c71d3a851.html"
+    },
+    {
+      "id": "doc-150",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T14:53:38.323153Z",
+      "sha256": "048ccbda90cd0e5c55721d84b7a20d4d37b3975344652003c536c9115edf01cb",
+      "plik": "048ccbda90cd0e5c.html"
+    },
+    {
+      "id": "doc-151",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T14:53:39.576140Z",
+      "sha256": "8c9a5f2b01ae884b47aaf91ca22e7d447f77d24b95cfcdf9a96d47ecaa071fd6",
+      "plik": "8c9a5f2b01ae884b.html"
+    },
+    {
+      "id": "doc-152",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T14:53:40.857663Z",
+      "sha256": "05793393a5d293b32c84c29869c5a9f5a4da6114e0482028dbdb791bafc29ef0",
+      "plik": "05793393a5d293b3.html"
+    },
+    {
+      "id": "doc-153",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T14:53:42.152052Z",
+      "sha256": "34c4b51e03e3721d8d34bef5c4a98e85b4a0adfb376308e5ef076dcfbc71a3a1",
+      "plik": "34c4b51e03e3721d.html"
+    },
+    {
+      "id": "doc-154",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T14:53:43.418057Z",
+      "sha256": "1962f514802d137968d6bdf2d96cd426793a5eaa32e79dc809d0a95687d42acf",
+      "plik": "1962f514802d1379.html"
+    },
+    {
+      "id": "doc-155",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T14:53:44.671758Z",
+      "sha256": "2d92080b5cee49a170314ef980833a8d66f9e031780eefaf207739307ce11c77",
+      "plik": "2d92080b5cee49a1.html"
+    },
+    {
+      "id": "doc-156",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T14:53:45.949644Z",
+      "sha256": "74f80b2550dec58df71b766ff7ef453bd5bbe741852888b55cc1d37470d009fe",
+      "plik": "74f80b2550dec58d.html"
+    },
+    {
+      "id": "doc-157",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T14:53:47.247745Z",
+      "sha256": "3d8a85b014f45190a643d55ce31449c4c57593395897b4084a9a504f8e92ff7a",
+      "plik": "3d8a85b014f45190.html"
+    },
+    {
+      "id": "doc-158",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T14:53:48.631578Z",
+      "sha256": "53231d8e9fdaf23218ddcbf4876feb19509f0b2d14dd6309d3bb7c620e883cde",
+      "plik": "53231d8e9fdaf232.html"
+    },
+    {
+      "id": "doc-159",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T14:53:49.890985Z",
+      "sha256": "1f7aadb60821632d28645d569970672f8fb34a52d4328025e5b7e35b715a0426",
+      "plik": "1f7aadb60821632d.html"
+    },
+    {
+      "id": "doc-160",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T14:53:51.165020Z",
+      "sha256": "653ca605228c5dbaa0ffcb25d99f283e051a6fab2799eeff561b5c601d04952f",
+      "plik": "653ca605228c5dba.html"
+    },
+    {
+      "id": "doc-161",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T14:53:52.459589Z",
+      "sha256": "eb46cb818d1ab3c788ef4a84bf167eaf6e7bbdb3448ac059c7831ae28a441962",
+      "plik": "eb46cb818d1ab3c7.html"
+    },
+    {
+      "id": "doc-162",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T14:53:53.721670Z",
+      "sha256": "0fd486c9dd4ea398130fdfe605e52c1762a013d406e74e460c72bc91b076bf2f",
+      "plik": "0fd486c9dd4ea398.html"
+    },
+    {
+      "id": "doc-163",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T14:53:55.081427Z",
+      "sha256": "3783794ea4f95f134b06051ee3eb02b312be4b8b5d29a987ed3e98a2d71f8507",
+      "plik": "3783794ea4f95f13.html"
+    },
+    {
+      "id": "doc-164",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T14:53:56.363717Z",
+      "sha256": "6094d0068ec901e0ffe41d6d42aced691136d4ca08da29d644a5f0e3b768b3b5",
+      "plik": "6094d0068ec901e0.html"
+    },
+    {
+      "id": "doc-165",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T14:53:57.623197Z",
+      "sha256": "70f4a06529d1fe775d2a0ccd525a631012309ea59da02dd3ff7bfa9a5d75d4d0",
+      "plik": "70f4a06529d1fe77.html"
+    },
+    {
+      "id": "doc-166",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T14:53:58.940853Z",
+      "sha256": "7660363ec65ee5436231331f1aaf13d3e573c8c7285524955491317f5ab7cee0",
+      "plik": "7660363ec65ee543.html"
+    },
+    {
+      "id": "doc-167",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T14:54:00.213354Z",
+      "sha256": "717ef44f56bd8d5ce963317a0bb9b13e5bf87cb76ad828705aa4893ddb247ac6",
+      "plik": "717ef44f56bd8d5c.html"
+    },
+    {
+      "id": "doc-168",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T14:54:01.511514Z",
+      "sha256": "c77bbdcaeab58872d526ffb91c8421ba498a485c39712f9e424754908b8c2ffa",
+      "plik": "c77bbdcaeab58872.html"
+    },
+    {
+      "id": "doc-169",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T14:54:02.805020Z",
+      "sha256": "9ef09f2e265beea78f18fe77c9a0343f29e37420b22ba76d0bb9e0ccd900f1f2",
+      "plik": "9ef09f2e265beea7.html"
+    },
+    {
+      "id": "doc-170",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T14:54:04.097990Z",
+      "sha256": "75bde6fae463e19a969070f07ea0a22c92176710785d57f24892935c46f6ab16",
+      "plik": "75bde6fae463e19a.html"
+    },
+    {
+      "id": "doc-171",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T14:54:05.520401Z",
+      "sha256": "94b620a2ce224434eecf86f78d3a26eefe51d3a4033f75ed20b90e4276598561",
+      "plik": "94b620a2ce224434.html"
+    },
+    {
+      "id": "doc-172",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T14:54:06.899908Z",
+      "sha256": "725d0e365f306878db75b2c8f5ac0be5c02689a8d3c65790feb305255f9933da",
+      "plik": "725d0e365f306878.html"
+    },
+    {
+      "id": "doc-173",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T14:54:08.286935Z",
+      "sha256": "58975c6a1a51714cbd12cd33dedd0e533c28060a54097bc4fa3a18d2f0519436",
+      "plik": "58975c6a1a51714c.html"
+    },
+    {
+      "id": "doc-174",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T14:54:09.661616Z",
+      "sha256": "cc07a85de4dabf271441f312f8baaba6adc8824216ece75d722e3365af3daefc",
+      "plik": "cc07a85de4dabf27.html"
+    },
+    {
+      "id": "doc-175",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T14:54:11.022428Z",
+      "sha256": "3e366947ed048b54ad110369e67563a7b22001f754181da85b25e92bbdba9429",
+      "plik": "3e366947ed048b54.html"
+    },
+    {
+      "id": "doc-176",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T14:54:12.480831Z",
+      "sha256": "2f62f5f72fe9f39b55897c156c306a18773774fb5fb81af8b3b28a5283caa05d",
+      "plik": "2f62f5f72fe9f39b.html"
+    },
+    {
+      "id": "doc-177",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T14:54:13.863177Z",
+      "sha256": "030a836eccd192cfed65693b2ed36fca907cc80491725c6e05f0ffd739d52108",
+      "plik": "030a836eccd192cf.html"
+    },
+    {
+      "id": "doc-178",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T14:54:15.284382Z",
+      "sha256": "983f50b4f60cec0962ab74ab5e42433cc310a65b4b13a5e25947f3e049d9cb31",
+      "plik": "983f50b4f60cec09.html"
+    },
+    {
+      "id": "doc-179",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T14:54:16.661044Z",
+      "sha256": "02a895e94ae485a6375221306ec3b61038aaad6517d18fc1ae50c0377f21fcbc",
+      "plik": "02a895e94ae485a6.html"
+    },
+    {
+      "id": "doc-180",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T14:54:18.080671Z",
+      "sha256": "1e0d319b523e7b693abcc1aaef38bc6e5071bd5c5f089e7fd0848ec5e8fc905e",
+      "plik": "1e0d319b523e7b69.html"
+    },
+    {
+      "id": "doc-181",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T14:54:19.460083Z",
+      "sha256": "eb69592c547de07bfbfc96fcba47ad34239b635c4f64f97074d80322faebd4c4",
+      "plik": "eb69592c547de07b.html"
+    },
+    {
+      "id": "doc-182",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T14:54:21.028558Z",
+      "sha256": "157e46c605c2ef025a84b5081253177cd14762fe3df11fe5c528169879c05233",
+      "plik": "157e46c605c2ef02.html"
+    },
+    {
+      "id": "doc-183",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T14:54:22.554415Z",
+      "sha256": "5ec2229c8a055ffc079af50a88b48c934676add6167237e01362a083bb1215c0",
+      "plik": "5ec2229c8a055ffc.html"
+    },
+    {
+      "id": "doc-184",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T14:54:24.003709Z",
+      "sha256": "8d27b321d556763cf4b974b674bc474c02eea8e49f13943bee44b3da87d2d387",
+      "plik": "8d27b321d556763c.html"
+    },
+    {
+      "id": "doc-185",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T14:54:25.574174Z",
+      "sha256": "e28cf85c2d0f2801148ed6dcbaee70970e8df8cefd3489b16a23e0140ccb5187",
+      "plik": "e28cf85c2d0f2801.html"
+    },
+    {
+      "id": "doc-186",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T14:54:26.999058Z",
+      "sha256": "47b6c3baa5b0c52cfe4806c221536c40df6892b3978d99c5a47f2d0b29f911d8",
+      "plik": "47b6c3baa5b0c52c.html"
+    },
+    {
+      "id": "doc-187",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T14:54:28.380734Z",
+      "sha256": "0894f8b31de632072d97df99bc56266161ebe94df8b45d16798830f31afe7cde",
+      "plik": "0894f8b31de63207.html"
+    },
+    {
+      "id": "doc-188",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T14:54:29.778751Z",
+      "sha256": "67587feea847e39cee9ccf4502ccbbecff45fd48dc52ae259f01e5560a05e557",
+      "plik": "67587feea847e39c.html"
+    },
+    {
+      "id": "doc-189",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T14:54:31.199323Z",
+      "sha256": "b146f21d297a50ded18fb2a947afef9078c3a8a8ee574f8ddf6f325371097005",
+      "plik": "b146f21d297a50de.html"
+    },
+    {
+      "id": "doc-190",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T14:54:32.580921Z",
+      "sha256": "cb5999ebc22db0117325c698bfea51c389b91f4aec03aad901dd5e408898851e",
+      "plik": "cb5999ebc22db011.html"
+    },
+    {
+      "id": "doc-191",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T14:54:33.991122Z",
+      "sha256": "a451573e27536f7a2308f8bf7f244f659e8e5b2195b940a532ed931592c4ab04",
+      "plik": "a451573e27536f7a.html"
+    },
+    {
+      "id": "doc-192",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T14:54:35.447977Z",
+      "sha256": "ae75909159d9856008a91ede0f706117e8c3182e1d8fe7170d55032fce290b2a",
+      "plik": "ae75909159d98560.html"
+    },
+    {
+      "id": "doc-193",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T14:54:36.904840Z",
+      "sha256": "d02e1c61f9d6abf568b7611c3f780730c7a200290ecfada004e3c10da6d44254",
+      "plik": "d02e1c61f9d6abf5.html"
+    },
+    {
+      "id": "doc-194",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T14:54:38.308724Z",
+      "sha256": "00780291af795391270cbf303db5748bf515d054a7d014d4f05a95a35a54dfc1",
+      "plik": "00780291af795391.html"
+    },
+    {
+      "id": "doc-195",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T14:54:39.691622Z",
+      "sha256": "dc0889e18b4f3eeda1a16a034684b1505164f596c9099883c04de5dcfc5e56c1",
+      "plik": "dc0889e18b4f3eed.html"
+    },
+    {
+      "id": "doc-196",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T14:54:41.066975Z",
+      "sha256": "2989a90b895545c01531e366e391bea2507850c8d18f78127ab7ab7589650834",
+      "plik": "2989a90b895545c0.html"
+    },
+    {
+      "id": "doc-197",
+      "typ": "strona",
+      "zrodlo": "Yahoo Finance",
+      "adres": "https://query1.finance.yahoo.com/v8/finance/chart/CRI.WA?range=5y&interval=1d",
+      "opis": "kurs (kontrola)",
+      "pobrano": "2026-11-18T14:54:58.201950Z",
+      "sha256": "4e2e608a399da6fabfd61923e19b85f7bfb79a8a53b160b22d174896edb457bd",
+      "plik": "4e2e608a399da6fa.json"
+    },
+    {
+      "id": "doc-198",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T14:56:13.282125Z",
+      "sha256": "6b9d68f8e3d304f43cc1b5b69bb00ddbce85800f188363d2caa0e0a1b0a963be",
+      "plik": "6b9d68f8e3d304f4.html"
+    },
+    {
+      "id": "doc-199",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T14:56:14.875869Z",
+      "sha256": "05f5380ca3a6372f3c1471083296dc25c7e2b95df2c08b4578defc17215c04c3",
+      "plik": "05f5380ca3a6372f.html"
+    },
+    {
+      "id": "doc-200",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T14:56:16.280914Z",
+      "sha256": "97c2d0a4a0f8f64fa7acff1f49aa4aa924df1bae13a57daa2028340ffa55779f",
+      "plik": "97c2d0a4a0f8f64f.html"
+    },
+    {
+      "id": "doc-201",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T14:56:17.833268Z",
+      "sha256": "8b009d9402d1e9d64e43e5b02a36568d6cfdeedc01b961e13172cc80330a23c3",
+      "plik": "8b009d9402d1e9d6.html"
+    },
+    {
+      "id": "doc-202",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T14:56:19.131023Z",
+      "sha256": "0a1070f875044c5cbd3e3ad20ac5502c3721847aed91eaf99b9c6fa7d4e0fae4",
+      "plik": "0a1070f875044c5c.html"
+    },
+    {
+      "id": "doc-203",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T14:56:20.564042Z",
+      "sha256": "96091f73cde3a29303281d60fd0b71de0c0a106cdaa34bc52a6c95fe32552630",
+      "plik": "96091f73cde3a293.html"
+    },
+    {
+      "id": "doc-204",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T14:56:21.892226Z",
+      "sha256": "6ce7b19105f700f8b5122b70c658e343809015f64f6ddb2d80b25880ad2ee9e4",
+      "plik": "6ce7b19105f700f8.html"
+    },
+    {
+      "id": "doc-205",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T14:56:23.193600Z",
+      "sha256": "07c2ddadb5273f83e37030cee7ed7c0662fcef734b4b7236200364d9585c6168",
+      "plik": "07c2ddadb5273f83.html"
+    },
+    {
+      "id": "doc-206",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T14:56:24.562521Z",
+      "sha256": "c032a1f429a5360bb8a4655ecf3d727f30742f10508400c454456f9a960234ee",
+      "plik": "c032a1f429a5360b.html"
+    },
+    {
+      "id": "doc-207",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T14:56:25.857015Z",
+      "sha256": "d796f2a5ec54da16d45a39d937d50fe5cc02218ce72c6428ec593d355541049d",
+      "plik": "d796f2a5ec54da16.html"
+    },
+    {
+      "id": "doc-208",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T14:56:27.263581Z",
+      "sha256": "c2582f492050a64b32f1ecb8067145b799959187142c15bde21e5c319a9fbd68",
+      "plik": "c2582f492050a64b.html"
+    },
+    {
+      "id": "doc-209",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T14:56:28.590663Z",
+      "sha256": "d6851159409943a868f48852d173035aa964e1c645c941377658642a8e7c174b",
+      "plik": "d6851159409943a8.html"
+    },
+    {
+      "id": "doc-210",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T14:56:29.879148Z",
+      "sha256": "344edb669df25497a120ef9f981239526dc719d5359014950c46b3f61b1efc34",
+      "plik": "344edb669df25497.html"
+    },
+    {
+      "id": "doc-211",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T14:56:31.189338Z",
+      "sha256": "734db57cf26a2550ddbdfaa06142321f49847de4db065e67e8a07d63aee79046",
+      "plik": "734db57cf26a2550.html"
+    },
+    {
+      "id": "doc-212",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T14:56:32.495060Z",
+      "sha256": "c97e95262fa796e311bde3cc35e638d361e2e2c8ce3991eabc9c69a6f26c15f4",
+      "plik": "c97e95262fa796e3.html"
+    },
+    {
+      "id": "doc-213",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T14:56:33.803374Z",
+      "sha256": "7a71938243a5ded50fd21de75d44f8c040d0dac7a35699e44d4bd36503cdecf2",
+      "plik": "7a71938243a5ded5.html"
+    },
+    {
+      "id": "doc-214",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T14:56:35.099407Z",
+      "sha256": "4c6da9f9718a9e5b76e26573fd9d8a62eace7fa120ace4fcb130477abe119637",
+      "plik": "4c6da9f9718a9e5b.html"
+    },
+    {
+      "id": "doc-215",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T14:56:36.404245Z",
+      "sha256": "3e8010cbeb3351710c597fe289ff671cf6591f2fa45c56a4b0f32acdaaabb807",
+      "plik": "3e8010cbeb335171.html"
+    },
+    {
+      "id": "doc-216",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T14:56:37.748840Z",
+      "sha256": "c053ecbfa71fad22f85ce092c1a1174d261b259b78c3a5b93bcffdd7a1e771d3",
+      "plik": "c053ecbfa71fad22.html"
+    },
+    {
+      "id": "doc-217",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T14:56:39.041261Z",
+      "sha256": "008fb50f13ebb3b94cda22e40cc4b2e8eb91403d1dec7edc65b18730dca30444",
+      "plik": "008fb50f13ebb3b9.html"
+    },
+    {
+      "id": "doc-218",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T14:56:40.520754Z",
+      "sha256": "919d6f5cea11e140bb6b77dced5d67feddf0d8b1a1d12cdd6cac98594000bf2b",
+      "plik": "919d6f5cea11e140.html"
+    },
+    {
+      "id": "doc-219",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T14:56:41.884761Z",
+      "sha256": "d6ceca97b4f4fa17abd3607fbd57f89787ee9c7b896143ea8b637b2e8d14899a",
+      "plik": "d6ceca97b4f4fa17.html"
+    },
+    {
+      "id": "doc-220",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T14:56:43.199776Z",
+      "sha256": "d7c401b587583a3645424c497e3e72dd961a28e5e341e9607dff03219884fd73",
+      "plik": "d7c401b587583a36.html"
+    },
+    {
+      "id": "doc-221",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T14:56:44.569075Z",
+      "sha256": "22d840c2bd762319236c73c2fd43043c642e9e639225d859f911266e663612f2",
+      "plik": "22d840c2bd762319.html"
+    },
+    {
+      "id": "doc-222",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T14:56:45.878521Z",
+      "sha256": "b16e88afca053acdc8bd9e380125f78b9f468321a01ce284e3ba1419ca24bb36",
+      "plik": "b16e88afca053acd.html"
+    },
+    {
+      "id": "doc-223",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T14:56:47.196299Z",
+      "sha256": "a43bfc11882cf994c185acabcda3d8401e0b04d192401e3ec49752db4498d8bb",
+      "plik": "a43bfc11882cf994.html"
+    },
+    {
+      "id": "doc-224",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T14:56:48.529500Z",
+      "sha256": "14855f0a0b4c17cb56aa44275d57765e62088054aae4000dd7bdd3a43b4dbd31",
+      "plik": "14855f0a0b4c17cb.html"
+    },
+    {
+      "id": "doc-225",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T14:56:49.836412Z",
+      "sha256": "98e0770804b05dd523d40885be819bf2af70677a1c449d8a852a38eb11b2f776",
+      "plik": "98e0770804b05dd5.html"
+    },
+    {
+      "id": "doc-226",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T14:56:51.136083Z",
+      "sha256": "1a97a5781f6ae798513289785941de3a1d585e2c5ecbbf696d2ec913303ebbe9",
+      "plik": "1a97a5781f6ae798.html"
+    },
+    {
+      "id": "doc-227",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T14:56:52.425608Z",
+      "sha256": "b5c3984b1092e88d7da23e3d746aa7edbc66c1a8f3389750f12297984dfc0cee",
+      "plik": "b5c3984b1092e88d.html"
+    },
+    {
+      "id": "doc-228",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T14:56:53.748317Z",
+      "sha256": "8953e2b7a6229e457bfc28a69a720f96e172a2cf6663c00dfccdc306fa1d5ee9",
+      "plik": "8953e2b7a6229e45.html"
+    },
+    {
+      "id": "doc-229",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T14:56:55.043867Z",
+      "sha256": "8b1eb27d7890b4e71f6497d79ffddc633f9533a1c9fa426e853e5678e4204ba9",
+      "plik": "8b1eb27d7890b4e7.html"
+    },
+    {
+      "id": "doc-230",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T14:56:56.209996Z",
+      "sha256": "57b2c024c3d8d93fc3b615e07989e5a9dd50eed0cacb795684c7569a51dc286b",
+      "plik": "57b2c024c3d8d93f.html"
+    },
+    {
+      "id": "doc-231",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T14:56:57.636088Z",
+      "sha256": "47508bdc462e37900040d42bcdb8288e2637b3a00b2401b64166ba0b542b14cd",
+      "plik": "47508bdc462e3790.html"
+    },
+    {
+      "id": "doc-232",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T14:56:59.059760Z",
+      "sha256": "fa78ed76231a3c62567f02dbf29bbdbce06dac4bc24458e891e8e38f80cd547b",
+      "plik": "fa78ed76231a3c62.html"
+    },
+    {
+      "id": "doc-233",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T14:57:00.710635Z",
+      "sha256": "f6313a0172ad583103d98925f0011880116e6d918d0075b8a2ff37087cd457dc",
+      "plik": "f6313a0172ad5831.html"
+    },
+    {
+      "id": "doc-234",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T14:57:02.116327Z",
+      "sha256": "5a7f3f3a42340cd965b11edfaee0f89b292bf057f9c1226ff2b73e8c977473a4",
+      "plik": "5a7f3f3a42340cd9.html"
+    },
+    {
+      "id": "doc-235",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T14:57:03.585135Z",
+      "sha256": "84ed4babe7dcaa95aa05539bf5f4a5c3e38febe1354464607824013b3d920111",
+      "plik": "84ed4babe7dcaa95.html"
+    },
+    {
+      "id": "doc-236",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T14:57:05.005125Z",
+      "sha256": "8872f5ad213b7234cbd18dee8faefb108eba347022708e15c8c4dfa5802fa862",
+      "plik": "8872f5ad213b7234.html"
+    },
+    {
+      "id": "doc-237",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T14:57:06.589604Z",
+      "sha256": "f43c9a306106bdff75c428beaab974f680f7b0dab6af55386ec73b546f2430c8",
+      "plik": "f43c9a306106bdff.html"
+    },
+    {
+      "id": "doc-238",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T14:57:08.187480Z",
+      "sha256": "c1fd1943b96aba1582527ff7880c4367db9f581f9af7234f9500f1c5e728bb4e",
+      "plik": "c1fd1943b96aba15.html"
+    },
+    {
+      "id": "doc-239",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T14:57:09.635223Z",
+      "sha256": "d7baf9b1888520e30af646d5b9050e8c89c7397e1050e11fa4ede5ee2bd3338f",
+      "plik": "d7baf9b1888520e3.html"
+    },
+    {
+      "id": "doc-240",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T14:57:11.078217Z",
+      "sha256": "434255034c4007ac09542a26688d45130e22efffa73efff236cef3a50ba45e4f",
+      "plik": "434255034c4007ac.html"
+    },
+    {
+      "id": "doc-241",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T14:57:12.501105Z",
+      "sha256": "897012540667465b12f96144bb54d57c0018e5e7c0034dc7f02a859aeaca6f9d",
+      "plik": "897012540667465b.html"
+    },
+    {
+      "id": "doc-242",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T14:57:13.922260Z",
+      "sha256": "aefb41c9977330cd0c6114fe405c4776b014006425e716043c0d7f80076d859c",
+      "plik": "aefb41c9977330cd.html"
+    },
+    {
+      "id": "doc-243",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T14:57:15.424282Z",
+      "sha256": "2f212e31d2c4cd9622fc7bafef6bdfb355a31114a06e743f3a23245cb5e3221d",
+      "plik": "2f212e31d2c4cd96.html"
+    },
+    {
+      "id": "doc-244",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T14:57:16.838733Z",
+      "sha256": "ba1b4c8f4e34f0e01cac91c44fd38e9583e90524f9643066146b698075a8294f",
+      "plik": "ba1b4c8f4e34f0e0.html"
+    },
+    {
+      "id": "doc-245",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T14:57:18.270944Z",
+      "sha256": "2110e722e923e1cba158d643dd1d59a384884ce532fd2570af468298f9405a10",
+      "plik": "2110e722e923e1cb.html"
+    },
+    {
+      "id": "doc-246",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T14:57:19.721878Z",
+      "sha256": "6d9ae848567ad2bbb0037a5ece16ae7a60d863c3abc82ea2c31f7baa03982963",
+      "plik": "6d9ae848567ad2bb.html"
+    },
+    {
+      "id": "doc-247",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T14:57:21.315010Z",
+      "sha256": "23475fb0aa84272e00f186b63e2663bc849723abf8dfdcad14848b40f5f1c95d",
+      "plik": "23475fb0aa84272e.html"
+    },
+    {
+      "id": "doc-248",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T14:57:22.738377Z",
+      "sha256": "9c92f85ef767e56101ea44e2dd850e4e750c71257a19b4056d24673ee656a7c5",
+      "plik": "9c92f85ef767e561.html"
+    },
+    {
+      "id": "doc-249",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T14:57:24.150121Z",
+      "sha256": "a76b3f255aece4dd15aa413f89a0b111ced5c6911081bb53f4f699339ed0aa21",
+      "plik": "a76b3f255aece4dd.html"
+    },
+    {
+      "id": "doc-250",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T14:57:25.531955Z",
+      "sha256": "7dc1924d50b7c2257db6c57194e9a2254118f99447affad372f5787a623b7825",
+      "plik": "7dc1924d50b7c225.html"
+    },
+    {
+      "id": "doc-251",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T14:57:26.937196Z",
+      "sha256": "061e6faa7e471516727bc73ab196ceec6835e82412db4df57f7d0932d043db08",
+      "plik": "061e6faa7e471516.html"
+    },
+    {
+      "id": "doc-252",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T14:57:28.407034Z",
+      "sha256": "409105cbddce03843cf675be07210118307376fd6cc33f3fac0da8492c311d7f",
+      "plik": "409105cbddce0384.html"
+    },
+    {
+      "id": "doc-253",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T14:57:29.829206Z",
+      "sha256": "3c549a16f85cacf95f7bd9089474309b15a9a4837fe494684a0910b3a8ef721b",
+      "plik": "3c549a16f85cacf9.html"
+    },
+    {
+      "id": "doc-254",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T14:57:31.235117Z",
+      "sha256": "87386bb899c11ab7934b34d12f7a29cf47717c0621d168f6f89b0d712bf7baae",
+      "plik": "87386bb899c11ab7.html"
+    },
+    {
+      "id": "doc-255",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T14:57:32.865343Z",
+      "sha256": "3e71b9e9ae54a248bb1a11e5e8595083e0235adff60d9ca9b8ac1553fc2a63b6",
+      "plik": "3e71b9e9ae54a248.html"
+    },
+    {
+      "id": "doc-256",
+      "typ": "strona",
+      "zrodlo": "Yahoo Finance",
+      "adres": "https://query1.finance.yahoo.com/v8/finance/chart/CRI.WA?range=5y&interval=1d",
+      "opis": "kurs (kontrola)",
+      "pobrano": "2026-11-18T14:58:05.283713Z",
+      "sha256": "c206a9f75b37d68e18513180ad39511e7a03f917ac3230ce323cdfb12f63930b",
+      "plik": "c206a9f75b37d68e.json"
+    },
+    {
+      "id": "doc-257",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T14:58:58.415856Z",
+      "sha256": "cf296b0e638850800b1fcf50b7963243f6b6dacf53f90d6eaf9b70c6fad82010",
+      "plik": "cf296b0e63885080.html"
+    },
+    {
+      "id": "doc-258",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T14:58:59.981690Z",
+      "sha256": "5e452deabef31509b9e6e3431e96a8606585a225d8b1db64d9ff9b282daa03c2",
+      "plik": "5e452deabef31509.html"
+    },
+    {
+      "id": "doc-259",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T14:59:01.554078Z",
+      "sha256": "cb4506f9fa244e8cb0408a1cfb9369c5d17d5faf67e0219fdd282b26c7023c8c",
+      "plik": "cb4506f9fa244e8c.html"
+    },
+    {
+      "id": "doc-260",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T14:59:03.231119Z",
+      "sha256": "a733f86c7c1183a58dde6a24f8b0708b183a4fedc8f9e0f239f7b2ff3cb0d2a9",
+      "plik": "a733f86c7c1183a5.html"
+    },
+    {
+      "id": "doc-261",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T14:59:04.539257Z",
+      "sha256": "008c6ba17c8e79c7cc9e63cd8c4c461e623364cf10314021896257c8b914c21d",
+      "plik": "008c6ba17c8e79c7.html"
+    },
+    {
+      "id": "doc-262",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T14:59:06.074712Z",
+      "sha256": "6479027a34d7f735b6b769192a43054b6a79b3fa6588d27a29d459056193984a",
+      "plik": "6479027a34d7f735.html"
+    },
+    {
+      "id": "doc-263",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T14:59:07.446937Z",
+      "sha256": "0059d37d7af2dac9866d104ee42a341e62da46d5d27020c61607ae3c6f8b2085",
+      "plik": "0059d37d7af2dac9.html"
+    },
+    {
+      "id": "doc-264",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T14:59:08.747145Z",
+      "sha256": "cc1877d16d092a3fdf92d526b36ba8448e2415a38960a10256537c07d0f0ca27",
+      "plik": "cc1877d16d092a3f.html"
+    },
+    {
+      "id": "doc-265",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T14:59:10.051902Z",
+      "sha256": "7ceb6fb5a081188dedeb33b23165e80d7227c27b40a086e7e0258dc29c96bfe0",
+      "plik": "7ceb6fb5a081188d.html"
+    },
+    {
+      "id": "doc-266",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T14:59:11.327128Z",
+      "sha256": "739cebc4c89b2a6b8fb5982476b2738037ccacf4bda6d7d170f43b790a609a03",
+      "plik": "739cebc4c89b2a6b.html"
+    },
+    {
+      "id": "doc-267",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T14:59:12.645866Z",
+      "sha256": "486c3b63fd7283f2e8b66d36446d8a9169b667f2cd2f154225f6a598818f24bf",
+      "plik": "486c3b63fd7283f2.html"
+    },
+    {
+      "id": "doc-268",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T14:59:13.916672Z",
+      "sha256": "2e7d5a2e157b10fbbe8de83b6f7ec3b3dd675c0f882d8f87ac3c8a4fe4e95053",
+      "plik": "2e7d5a2e157b10fb.html"
+    },
+    {
+      "id": "doc-269",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T14:59:15.189916Z",
+      "sha256": "d45442f6938a3018c1d83f6cf4fb95b1ae6fb653cdad8c0001acc670a597824e",
+      "plik": "d45442f6938a3018.html"
+    },
+    {
+      "id": "doc-270",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T14:59:16.528778Z",
+      "sha256": "5ae72f93e8689a874f68c1145eab2de274014a54b4592e7757be4bddf304e6c2",
+      "plik": "5ae72f93e8689a87.html"
+    },
+    {
+      "id": "doc-271",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T14:59:17.899067Z",
+      "sha256": "fa95646767766bb575f086ae55eb1f78fb490bb4061f821e919c2241d4248d0d",
+      "plik": "fa95646767766bb5.html"
+    },
+    {
+      "id": "doc-272",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T14:59:19.217889Z",
+      "sha256": "8969bb2229e2dc9e4b87b568fa1a88ac29b2f3724f8444798967ada4801c0506",
+      "plik": "8969bb2229e2dc9e.html"
+    },
+    {
+      "id": "doc-273",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T14:59:20.491575Z",
+      "sha256": "d7f17a66108eae1a4554330dbae1306747e14b5840f3ed3358d5c55da7a09089",
+      "plik": "d7f17a66108eae1a.html"
+    },
+    {
+      "id": "doc-274",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T14:59:21.804266Z",
+      "sha256": "fba3d84e825bbe56f4371a71ad786f939cb39cfd11fc5f6bdf3bdf31b9913ec3",
+      "plik": "fba3d84e825bbe56.html"
+    },
+    {
+      "id": "doc-275",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T14:59:23.147006Z",
+      "sha256": "bd1812cf7fdb54dbc6fb8c95bd5053743fb7d2f3e35f1dbe19bd6bfbcca2a751",
+      "plik": "bd1812cf7fdb54db.html"
+    },
+    {
+      "id": "doc-276",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T14:59:24.447135Z",
+      "sha256": "3b16059fb41ecac0be7786776cb2ebbde80f91b28d5f38335eb2ebbaaa94a774",
+      "plik": "3b16059fb41ecac0.html"
+    },
+    {
+      "id": "doc-277",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T14:59:25.742196Z",
+      "sha256": "2e1dc8ba8ed0c0efdcc05b3d0c33c424ce5846e4b3854f81d3bf0dd16aecd8da",
+      "plik": "2e1dc8ba8ed0c0ef.html"
+    },
+    {
+      "id": "doc-278",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T14:59:27.028923Z",
+      "sha256": "0ad24bd37c518ba9ae2a23c1284aac7238ca3fbe6582f5aa926a1bcdbc9485ae",
+      "plik": "0ad24bd37c518ba9.html"
+    },
+    {
+      "id": "doc-279",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T14:59:28.595679Z",
+      "sha256": "00cd4f957150b2fafa1556089e8d7404048a4b93ed2890e5fba13e396a2695f2",
+      "plik": "00cd4f957150b2fa.html"
+    },
+    {
+      "id": "doc-280",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T14:59:29.893355Z",
+      "sha256": "7d49a179655b1e49f1f176e3090a3d408f69a6e5e8aca979c0969eac34c39473",
+      "plik": "7d49a179655b1e49.html"
+    },
+    {
+      "id": "doc-281",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T14:59:31.184547Z",
+      "sha256": "89affd30f8e11c9b9c793c07329fe7bde017f977c98e2ac1a5e1c6266e5c6622",
+      "plik": "89affd30f8e11c9b.html"
+    },
+    {
+      "id": "doc-282",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T14:59:32.455117Z",
+      "sha256": "e566a394884f7344768a902028c7ffca4ee2d1751ad59d353c4b6a8aea75b678",
+      "plik": "e566a394884f7344.html"
+    },
+    {
+      "id": "doc-283",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T14:59:33.764377Z",
+      "sha256": "092bafdc7ae56ac8c4b8395c42dcbaf7c6007ce6b2567b38f63a38751c0da99e",
+      "plik": "092bafdc7ae56ac8.html"
+    },
+    {
+      "id": "doc-284",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T14:59:35.129467Z",
+      "sha256": "eb4983127ff51e297b152bd9759cb057b9af3509d71967776c1d3e351763bf8a",
+      "plik": "eb4983127ff51e29.html"
+    },
+    {
+      "id": "doc-285",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T14:59:36.459542Z",
+      "sha256": "bf8fecffc6b04ffe2fa0cc66bfccdfa0e30db3c9d363d0205754b37540c68e4b",
+      "plik": "bf8fecffc6b04ffe.html"
+    },
+    {
+      "id": "doc-286",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T14:59:37.756633Z",
+      "sha256": "cb77f534b0c7354a90ae4dabb6b839b4dc9b143bfdf1068684971c3603e586fb",
+      "plik": "cb77f534b0c7354a.html"
+    },
+    {
+      "id": "doc-287",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T14:59:39.067090Z",
+      "sha256": "6dd42455223503dc008ce9538f09720437e768c5530a0bcdaf1526cbb9c5a11f",
+      "plik": "6dd42455223503dc.html"
+    },
+    {
+      "id": "doc-288",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T14:59:40.399916Z",
+      "sha256": "a730ba1e264f71c0d752d2a15b36264d2a9d9894b1169c36b6056dc3699589ee",
+      "plik": "a730ba1e264f71c0.html"
+    },
+    {
+      "id": "doc-289",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T14:59:41.811030Z",
+      "sha256": "c87275e53f87d7c0c5be5683503a1ab026236cdc1e34cbf5df8001fe8678e56c",
+      "plik": "c87275e53f87d7c0.html"
+    },
+    {
+      "id": "doc-290",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T14:59:43.220355Z",
+      "sha256": "70ba00693f064a8a38b04260e16ecaa174a6368b32560a52fa5ae00bf39f6595",
+      "plik": "70ba00693f064a8a.html"
+    },
+    {
+      "id": "doc-291",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T14:59:44.695857Z",
+      "sha256": "5a2a5a0a89355c266775762d6846974e1b2152d2ce3358095984ff12f69ea996",
+      "plik": "5a2a5a0a89355c26.html"
+    },
+    {
+      "id": "doc-292",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T14:59:46.086546Z",
+      "sha256": "6351ee9f38dbee37e9aafebf3161724d9622a850ec64887ce453f0ad81861e3d",
+      "plik": "6351ee9f38dbee37.html"
+    },
+    {
+      "id": "doc-293",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T14:59:47.492678Z",
+      "sha256": "f83eaa2ffb146f97d23f5350ce5c298fc2cf4d0beb4b135436b6b9cfbdb096f8",
+      "plik": "f83eaa2ffb146f97.html"
+    },
+    {
+      "id": "doc-294",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T14:59:48.978529Z",
+      "sha256": "860af9cfb57305b6fec1a9046b6c1c8cd2a20649c689ed28bf8682aa4ea040d7",
+      "plik": "860af9cfb57305b6.html"
+    },
+    {
+      "id": "doc-295",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T14:59:50.431175Z",
+      "sha256": "b074608e06a8c4a5a8f7134b8cbdcec5afe77eebb4b141c1f40e48daa1d6c125",
+      "plik": "b074608e06a8c4a5.html"
+    },
+    {
+      "id": "doc-296",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T14:59:52.015079Z",
+      "sha256": "4ba7954bd875891ebdf5624e731a0d987650396588e12f42c79e98883e048a0b",
+      "plik": "4ba7954bd875891e.html"
+    },
+    {
+      "id": "doc-297",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T14:59:53.425377Z",
+      "sha256": "371060c0a4a844b8024ce1117f24c0d29f57aa257f7d41f82733075137ccc9a0",
+      "plik": "371060c0a4a844b8.html"
+    },
+    {
+      "id": "doc-298",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T14:59:54.988856Z",
+      "sha256": "c09ae62d62f093bedfe010b50e727e10563eab38abe5005418833bb08be837cc",
+      "plik": "c09ae62d62f093be.html"
+    },
+    {
+      "id": "doc-299",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T14:59:56.453378Z",
+      "sha256": "eb657c2c85ae89b768da6e7dd84fe5e04096fc4f6409cc334d0adcf09d14b3f2",
+      "plik": "eb657c2c85ae89b7.html"
+    },
+    {
+      "id": "doc-300",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T14:59:57.880893Z",
+      "sha256": "bd5806fc1d9a5c56ce16cc215af3bd4b7b457aa675cf18be27c3d2bac59e6c4b",
+      "plik": "bd5806fc1d9a5c56.html"
+    },
+    {
+      "id": "doc-301",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T14:59:59.343052Z",
+      "sha256": "1de229bf5ed85a7abd45b1b0499d256598e4a8918773245539a25798a0e70747",
+      "plik": "1de229bf5ed85a7a.html"
+    },
+    {
+      "id": "doc-302",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T15:00:00.797368Z",
+      "sha256": "f40ec15ed1eaf5c2dda4f3a262381134053482e1f3988dec9b6ed667140e18c0",
+      "plik": "f40ec15ed1eaf5c2.html"
+    },
+    {
+      "id": "doc-303",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T15:00:02.512028Z",
+      "sha256": "18e1473e097a35b59a4ecca3500edac7b0e41b822945510fae256172ba0fbbad",
+      "plik": "18e1473e097a35b5.html"
+    },
+    {
+      "id": "doc-304",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T15:00:04.054652Z",
+      "sha256": "227cc9616eaa9d16f67d653ef58d71a35d9169fd38bee53f7019a74461aa90e5",
+      "plik": "227cc9616eaa9d16.html"
+    },
+    {
+      "id": "doc-305",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T15:00:05.762652Z",
+      "sha256": "c087f7f78fbe228a2082f772cffb7e024cfa83f5965e31a899993b4932d794c4",
+      "plik": "c087f7f78fbe228a.html"
+    },
+    {
+      "id": "doc-306",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T15:00:07.189405Z",
+      "sha256": "00225a75e4bd7e2e87ef916ea1138cfb891b3890197d4b79c7d224d84ba4bea3",
+      "plik": "00225a75e4bd7e2e.html"
+    },
+    {
+      "id": "doc-307",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T15:00:08.732645Z",
+      "sha256": "e2a691a94b1e86109079806ea5a4a687216c606b155bda1fe84f393d08b125ce",
+      "plik": "e2a691a94b1e8610.html"
+    },
+    {
+      "id": "doc-308",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T15:00:10.177250Z",
+      "sha256": "09ce3af14603bf7367b72402bdb58dc16fa3cf791422c8d60ca13940ae8f6f33",
+      "plik": "09ce3af14603bf73.html"
+    },
+    {
+      "id": "doc-309",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T15:00:11.615844Z",
+      "sha256": "677aa4d202e0c9a8d245747b20866ca1ab45a1adbd62038302eecd2e0e231086",
+      "plik": "677aa4d202e0c9a8.html"
+    },
+    {
+      "id": "doc-310",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T15:00:13.029091Z",
+      "sha256": "4a159d56902dcfe7421b5d9ac25e29185719e854a0c0f5235e22362d551932c5",
+      "plik": "4a159d56902dcfe7.html"
+    },
+    {
+      "id": "doc-311",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T15:00:14.431316Z",
+      "sha256": "f8258e106cced02511ba6626ed0a1b36df023f92acef10095f52f51bfe2c0a6e",
+      "plik": "f8258e106cced025.html"
+    },
+    {
+      "id": "doc-312",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T15:00:15.816874Z",
+      "sha256": "474a57ce2cba2e0680a0b5c2e07cbf6666112f8b23c0c51e46a383f7f70dec9b",
+      "plik": "474a57ce2cba2e06.html"
+    },
+    {
+      "id": "doc-313",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T15:00:17.386780Z",
+      "sha256": "b6014f74fbfca9f5791598df445102fca2cd4ebe608804d9afe6e5d613d67c95",
+      "plik": "b6014f74fbfca9f5.html"
+    },
+    {
+      "id": "doc-314",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T15:00:18.780399Z",
+      "sha256": "95742a94a8b46da8305bb806c89fb13576dcb7906cfc2c62b0f00501c0969888",
+      "plik": "95742a94a8b46da8.html"
+    },
+    {
+      "id": "doc-315",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/aktualnosci",
+      "opis": "strona aktualności spółki",
+      "pobrano": "2026-11-18T15:01:32.874686Z",
+      "sha256": "8519e03f01d981b42830be9a767c4d47cf2a0848875299fff41400be52ac7ba4",
+      "plik": "8519e03f01d981b4.html"
+    },
+    {
+      "id": "doc-316",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/relacje-inwestorskie/materialy-do-pobrania",
+      "opis": "materiały do pobrania, relacje inwestorskie",
+      "pobrano": "2026-11-18T15:01:33.815674Z",
+      "sha256": "5182f8f3d9846509abba86472ce254f35378ea424606c38f0d274c9a36061381",
+      "plik": "5182f8f3d9846509.html"
+    },
+    {
+      "id": "doc-317",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/aktualnosci/creotech-instruments-rozpoczyna-dzialalnosc-w-niemczech-stawia-na-wspolprace-z-niemieckim-sektorem-kosmicznym",
+      "opis": "komunikat: początek działalności w Niemczech (18.11.2026)",
+      "pobrano": "2026-11-18T15:01:51.293062Z",
+      "sha256": "c05d218d18f7d2436870462c4435b767c1efad7dcbda57fb05573e9d8eb18a1f",
+      "plik": "c05d218d18f7d243.html"
+    },
+    {
+      "id": "doc-318",
+      "typ": "raport_pdf",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/03fadc58b7bb2545bcf6151ce147f3e1c6032698.pdf",
+      "opis": "prezentacja: Strategia 2026-29",
+      "pobrano": "2026-11-18T15:02:14.568564Z",
+      "sha256": "c28a9a99a3ef7ced6169f597edf0428b3981d829b608905adc5025b0af36c07f",
+      "plik": "c28a9a99a3ef7ced.pdf"
+    },
+    {
+      "id": "doc-319",
+      "typ": "raport_pdf",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/5ed3440bffafc6a266e1edc22dbf003329d4e968.pdf",
+      "opis": "prezentacja inwestorska 2026",
+      "pobrano": "2026-11-18T15:02:16.592359Z",
+      "sha256": "443fce702baf23a807880ce1b84cc83353736f091675e74e0a477b2ed108efd5",
+      "plik": "443fce702baf23a8.pdf"
+    },
+    {
+      "id": "doc-320",
+      "typ": "raport_pdf",
+      "zrodlo": "spółka",
+      "adres": "https://cdn.sanity.io/files/lbgrp8oj/production/a3d547c525a7356465c5a33a9f80a1b085ba89c9.pdf",
+      "opis": "prezentacja wyników za rok 2025 (kwiecień 2026)",
+      "pobrano": "2026-11-18T15:02:19.478010Z",
+      "sha256": "ffcc7c2a8480a9d22951711774902f08bce5d61433e049f838b5cfbe895da36d",
+      "plik": "ffcc7c2a8480a9d2.pdf"
+    },
+    {
+      "id": "doc-321",
+      "typ": "strona",
+      "zrodlo": "spółka",
+      "adres": "https://creotech.pl/pl/relacje-inwestorskie/kalendarium",
+      "opis": "kalendarium relacji inwestorskich",
+      "pobrano": "2026-11-18T15:03:09.971039Z",
+      "sha256": "385bf58a4ee1b98aba289424fe9d568fd9000c38362417bed50d3ad8c8914619",
+      "plik": "385bf58a4ee1b98a.html"
+    },
+    {
+      "id": "doc-322",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI",
+      "opis": "rachunek roczne",
+      "pobrano": "2026-11-18T15:03:36.864676Z",
+      "sha256": "580a2b7eaf2f6aec56deb253efc3fcb9fc2c1bf551dd973a37504c35015be7b7",
+      "plik": "580a2b7eaf2f6aec.html"
+    },
+    {
+      "id": "doc-323",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/CRI,Q",
+      "opis": "rachunek kwartalne",
+      "pobrano": "2026-11-18T15:03:38.419342Z",
+      "sha256": "10eb21a0a3f2419459e21b739063631a2b6eb20f1afb2b02ad7e222804b6e2fa",
+      "plik": "10eb21a0a3f24194.html"
+    },
+    {
+      "id": "doc-324",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI",
+      "opis": "bilans roczne",
+      "pobrano": "2026-11-18T15:03:39.823396Z",
+      "sha256": "666573443bbbf86adea7913ea75d87eacad500971a9a08924683e9775d7bc8b3",
+      "plik": "666573443bbbf86a.html"
+    },
+    {
+      "id": "doc-325",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-bilans/CRI,Q",
+      "opis": "bilans kwartalne",
+      "pobrano": "2026-11-18T15:03:41.329271Z",
+      "sha256": "df8eaa830254537310a750057adf88d9770b033be8d956102ad15c96676583ce",
+      "plik": "df8eaa8302545373.html"
+    },
+    {
+      "id": "doc-326",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI",
+      "opis": "przeplywy roczne",
+      "pobrano": "2026-11-18T15:03:42.621136Z",
+      "sha256": "8ed03070a8d6c0e94bbe597dd651d14eb177035935589a86aab1328a6aaca7fe",
+      "plik": "8ed03070a8d6c0e9.html"
+    },
+    {
+      "id": "doc-327",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/raporty-finansowe-przeplywy-pieniezne/CRI,Q",
+      "opis": "przeplywy kwartalne",
+      "pobrano": "2026-11-18T15:03:44.057884Z",
+      "sha256": "79767b791af52818c2c8e4877ea96d8b0a802f4473c2b42aea8406c44e32d934",
+      "plik": "79767b791af52818.html"
+    },
+    {
+      "id": "doc-328",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI",
+      "opis": "notowania historyczne CRI, strona 1",
+      "pobrano": "2026-11-18T15:03:45.361060Z",
+      "sha256": "2479f5b2e2ed705d685f683fcea56318e9d03c2de2d2091d0b54903a4b7b015e",
+      "plik": "2479f5b2e2ed705d.html"
+    },
+    {
+      "id": "doc-329",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,2",
+      "opis": "notowania historyczne CRI, strona 2",
+      "pobrano": "2026-11-18T15:03:46.646880Z",
+      "sha256": "d83e3594c34baf7f74b8f91ad7db340ed57da9a85a17c5bf0ed1a5af10b02248",
+      "plik": "d83e3594c34baf7f.html"
+    },
+    {
+      "id": "doc-330",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,3",
+      "opis": "notowania historyczne CRI, strona 3",
+      "pobrano": "2026-11-18T15:03:47.948102Z",
+      "sha256": "ac4ce012bfdbcea35c618f3d293b95ae95f7f7ad1d3c26e435f809ad3089d9db",
+      "plik": "ac4ce012bfdbcea3.html"
+    },
+    {
+      "id": "doc-331",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,4",
+      "opis": "notowania historyczne CRI, strona 4",
+      "pobrano": "2026-11-18T15:03:49.282867Z",
+      "sha256": "2b7a2c1008ca4a68c7fbac7e0384251f11b603e7b5f22251625d9e0ede891237",
+      "plik": "2b7a2c1008ca4a68.html"
+    },
+    {
+      "id": "doc-332",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,5",
+      "opis": "notowania historyczne CRI, strona 5",
+      "pobrano": "2026-11-18T15:03:50.669018Z",
+      "sha256": "d6fe2ac82bd792c0fc3b16dba54c88a733696448198b2678f90ea5fdc67e7c0c",
+      "plik": "d6fe2ac82bd792c0.html"
+    },
+    {
+      "id": "doc-333",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,6",
+      "opis": "notowania historyczne CRI, strona 6",
+      "pobrano": "2026-11-18T15:03:51.978662Z",
+      "sha256": "083375d91f116a3fa82d6faf626e8383aef5bab7a46f3e75a2bfa6190622b90a",
+      "plik": "083375d91f116a3f.html"
+    },
+    {
+      "id": "doc-334",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,7",
+      "opis": "notowania historyczne CRI, strona 7",
+      "pobrano": "2026-11-18T15:03:53.258940Z",
+      "sha256": "8de2f666fe0563b7ab3b78997937bcd57be93d30465622b5d1949f7a72402d3d",
+      "plik": "8de2f666fe0563b7.html"
+    },
+    {
+      "id": "doc-335",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,8",
+      "opis": "notowania historyczne CRI, strona 8",
+      "pobrano": "2026-11-18T15:03:54.645735Z",
+      "sha256": "7375648c4e8069cbd5da06a6f4e8068eb2dbecfa68f0cb896b8914bf60369bf2",
+      "plik": "7375648c4e8069cb.html"
+    },
+    {
+      "id": "doc-336",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,9",
+      "opis": "notowania historyczne CRI, strona 9",
+      "pobrano": "2026-11-18T15:03:56.065807Z",
+      "sha256": "d500426237a434bdafb54cb1edae9dffebe645517b105796998996d36b3344bf",
+      "plik": "d500426237a434bd.html"
+    },
+    {
+      "id": "doc-337",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,10",
+      "opis": "notowania historyczne CRI, strona 10",
+      "pobrano": "2026-11-18T15:03:58.244577Z",
+      "sha256": "6d51d4e8ca57540e61bf14780e55e44c25ea6e15aa3958c102621135a63336ab",
+      "plik": "6d51d4e8ca57540e.html"
+    },
+    {
+      "id": "doc-338",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,11",
+      "opis": "notowania historyczne CRI, strona 11",
+      "pobrano": "2026-11-18T15:03:59.534036Z",
+      "sha256": "e42ac49951a2d3ee00bf5381e124223e2ea1221cb72e3c59af7aaf76d8926aeb",
+      "plik": "e42ac49951a2d3ee.html"
+    },
+    {
+      "id": "doc-339",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,12",
+      "opis": "notowania historyczne CRI, strona 12",
+      "pobrano": "2026-11-18T15:04:00.856387Z",
+      "sha256": "d3f581414b64d7077c709f558b447502706f379486bce9879a6fe7f3988bc577",
+      "plik": "d3f581414b64d707.html"
+    },
+    {
+      "id": "doc-340",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,13",
+      "opis": "notowania historyczne CRI, strona 13",
+      "pobrano": "2026-11-18T15:04:02.159810Z",
+      "sha256": "cbb6174ab8d91cce8947390577123c4fe831ea19406b265b6a983054dfd0c7be",
+      "plik": "cbb6174ab8d91cce.html"
+    },
+    {
+      "id": "doc-341",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,14",
+      "opis": "notowania historyczne CRI, strona 14",
+      "pobrano": "2026-11-18T15:04:03.477926Z",
+      "sha256": "ff41bea4ab798abdb0ff65f1feff7c1ae8d70b342c9e412effd7965ae1e19d50",
+      "plik": "ff41bea4ab798abd.html"
+    },
+    {
+      "id": "doc-342",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,15",
+      "opis": "notowania historyczne CRI, strona 15",
+      "pobrano": "2026-11-18T15:04:04.764932Z",
+      "sha256": "9ebfe882ddea35ffa8a35a8613681af8b17f06e46b29ce70da82329ba2acc25e",
+      "plik": "9ebfe882ddea35ff.html"
+    },
+    {
+      "id": "doc-343",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,16",
+      "opis": "notowania historyczne CRI, strona 16",
+      "pobrano": "2026-11-18T15:04:06.065060Z",
+      "sha256": "175a04aded816a271e2258f7a06b9d0a20f97a80131551b8bb33ffae8604693c",
+      "plik": "175a04aded816a27.html"
+    },
+    {
+      "id": "doc-344",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,17",
+      "opis": "notowania historyczne CRI, strona 17",
+      "pobrano": "2026-11-18T15:04:07.374681Z",
+      "sha256": "401910d98c011467c085a1c4a61dcc72835ec806356b95028564687987eef5fb",
+      "plik": "401910d98c011467.html"
+    },
+    {
+      "id": "doc-345",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,18",
+      "opis": "notowania historyczne CRI, strona 18",
+      "pobrano": "2026-11-18T15:04:08.674003Z",
+      "sha256": "d9e52e9bf3b5baf63ab7b52d089cc7aed69efafd146c56a09739e9d4a6a9ecdf",
+      "plik": "d9e52e9bf3b5baf6.html"
+    },
+    {
+      "id": "doc-346",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,19",
+      "opis": "notowania historyczne CRI, strona 19",
+      "pobrano": "2026-11-18T15:04:09.983337Z",
+      "sha256": "c7c82f12127d0f830a704f0799acd12aea6f3259a9f497cb3bcd6b6f469e251d",
+      "plik": "c7c82f12127d0f83.html"
+    },
+    {
+      "id": "doc-347",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,20",
+      "opis": "notowania historyczne CRI, strona 20",
+      "pobrano": "2026-11-18T15:04:11.261782Z",
+      "sha256": "b4727d7b6139fb5a036575fcc6b03af3cff4009633a84aa6fcbed229c1f1969d",
+      "plik": "b4727d7b6139fb5a.html"
+    },
+    {
+      "id": "doc-348",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,21",
+      "opis": "notowania historyczne CRI, strona 21",
+      "pobrano": "2026-11-18T15:04:12.615927Z",
+      "sha256": "84da7a2a8b7a5196e1d86f7d15a8e18cef116a17baa291f91286ae0419873525",
+      "plik": "84da7a2a8b7a5196.html"
+    },
+    {
+      "id": "doc-349",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,22",
+      "opis": "notowania historyczne CRI, strona 22",
+      "pobrano": "2026-11-18T15:04:13.904472Z",
+      "sha256": "bcb9fca196795b154ff41a40d578692096f1e0feead7e6aa62f9d327b8882049",
+      "plik": "bcb9fca196795b15.html"
+    },
+    {
+      "id": "doc-350",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,23",
+      "opis": "notowania historyczne CRI, strona 23",
+      "pobrano": "2026-11-18T15:04:15.197360Z",
+      "sha256": "b3a1a09d9b65f6767bf4a01b411a94b9bd5fd0513f4577bc82f2cb46ae7ccf16",
+      "plik": "b3a1a09d9b65f676.html"
+    },
+    {
+      "id": "doc-351",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,24",
+      "opis": "notowania historyczne CRI, strona 24",
+      "pobrano": "2026-11-18T15:04:16.475667Z",
+      "sha256": "2d49eec5ceae652d8fce8a6d86907532c358962852f3b4c2413a35daff884631",
+      "plik": "2d49eec5ceae652d.html"
+    },
+    {
+      "id": "doc-352",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,25",
+      "opis": "notowania historyczne CRI, strona 25",
+      "pobrano": "2026-11-18T15:04:17.778084Z",
+      "sha256": "27bccecf6a18e9b59149fce527c151635d36c8765043dd3648c93a6ce1bf05df",
+      "plik": "27bccecf6a18e9b5.html"
+    },
+    {
+      "id": "doc-353",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/CRI,26",
+      "opis": "notowania historyczne CRI, strona 26",
+      "pobrano": "2026-11-18T15:04:19.076779Z",
+      "sha256": "9d19ea961e184d4d6319856e583b022bc1d564697b7954f78d7b4bf640d3150f",
+      "plik": "9d19ea961e184d4d.html"
+    },
+    {
+      "id": "doc-354",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG",
+      "opis": "notowania historyczne WIG, strona 1",
+      "pobrano": "2026-11-18T15:04:20.573222Z",
+      "sha256": "1a6ef06cb50e240a3700ac0c437b9cedb7e193c20f3fbd96a86047d470299667",
+      "plik": "1a6ef06cb50e240a.html"
+    },
+    {
+      "id": "doc-355",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,2",
+      "opis": "notowania historyczne WIG, strona 2",
+      "pobrano": "2026-11-18T15:04:22.004373Z",
+      "sha256": "99fe48983f1b83a373c6ec4ea870c60fc029cd2c9f32ac2f1331f606dee1e8a9",
+      "plik": "99fe48983f1b83a3.html"
+    },
+    {
+      "id": "doc-356",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,3",
+      "opis": "notowania historyczne WIG, strona 3",
+      "pobrano": "2026-11-18T15:04:23.713134Z",
+      "sha256": "ed13ae0f3acd3fed21b5f8f48818602d68903248369f0947928cb65bd6cc7733",
+      "plik": "ed13ae0f3acd3fed.html"
+    },
+    {
+      "id": "doc-357",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,4",
+      "opis": "notowania historyczne WIG, strona 4",
+      "pobrano": "2026-11-18T15:04:25.175315Z",
+      "sha256": "e61697462589821a2be02cf710505afcfaff20a1584a8c9a47c9d37354d754f5",
+      "plik": "e61697462589821a.html"
+    },
+    {
+      "id": "doc-358",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,5",
+      "opis": "notowania historyczne WIG, strona 5",
+      "pobrano": "2026-11-18T15:04:26.637044Z",
+      "sha256": "88e094f9c7646e885082198a3e14b182f8a12b9de1c921600f7fa8eb01d8ffdc",
+      "plik": "88e094f9c7646e88.html"
+    },
+    {
+      "id": "doc-359",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,6",
+      "opis": "notowania historyczne WIG, strona 6",
+      "pobrano": "2026-11-18T15:04:28.050708Z",
+      "sha256": "f7c9d4b35d4f118f1aad4af131b59e430874762e4d458cb44eb48f403d113f04",
+      "plik": "f7c9d4b35d4f118f.html"
+    },
+    {
+      "id": "doc-360",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,7",
+      "opis": "notowania historyczne WIG, strona 7",
+      "pobrano": "2026-11-18T15:04:29.587771Z",
+      "sha256": "eaafad2f1598066b8a4b50a6fbde70eda5d42e6e2608936477f2741b992c2947",
+      "plik": "eaafad2f1598066b.html"
+    },
+    {
+      "id": "doc-361",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,8",
+      "opis": "notowania historyczne WIG, strona 8",
+      "pobrano": "2026-11-18T15:04:30.962490Z",
+      "sha256": "b3faa30ae5d54cf19dd26d1b7d0e6c6ec6fa0323c05e90456e2283f01b762f9d",
+      "plik": "b3faa30ae5d54cf1.html"
+    },
+    {
+      "id": "doc-362",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,9",
+      "opis": "notowania historyczne WIG, strona 9",
+      "pobrano": "2026-11-18T15:04:32.360435Z",
+      "sha256": "815afe724dfe2375af7a45ac205d8d161348ede5383d04820ed54453a1228ce0",
+      "plik": "815afe724dfe2375.html"
+    },
+    {
+      "id": "doc-363",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,10",
+      "opis": "notowania historyczne WIG, strona 10",
+      "pobrano": "2026-11-18T15:04:33.805395Z",
+      "sha256": "77e75c10bd6fc4ec03d82cd6366c53cb920924397cc576eea37ce0033742b739",
+      "plik": "77e75c10bd6fc4ec.html"
+    },
+    {
+      "id": "doc-364",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,11",
+      "opis": "notowania historyczne WIG, strona 11",
+      "pobrano": "2026-11-18T15:04:35.226271Z",
+      "sha256": "95ccfdf3de8e96021af39a6594a9c42a31ed5766fe8d8aa7adab78317b7ca759",
+      "plik": "95ccfdf3de8e9602.html"
+    },
+    {
+      "id": "doc-365",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,12",
+      "opis": "notowania historyczne WIG, strona 12",
+      "pobrano": "2026-11-18T15:04:36.684644Z",
+      "sha256": "a14e3640cf6b7b7f32d5645e46513db527c2c6276e590c4c84ec48f09329e837",
+      "plik": "a14e3640cf6b7b7f.html"
+    },
+    {
+      "id": "doc-366",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,13",
+      "opis": "notowania historyczne WIG, strona 13",
+      "pobrano": "2026-11-18T15:04:38.057265Z",
+      "sha256": "f975408fe9cd1850ea765ff6a0039b9c38cc45a3e2049574a3f835c6a298af21",
+      "plik": "f975408fe9cd1850.html"
+    },
+    {
+      "id": "doc-367",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,14",
+      "opis": "notowania historyczne WIG, strona 14",
+      "pobrano": "2026-11-18T15:04:39.459821Z",
+      "sha256": "cb1acf2a81f5e2da1dcfc73500bd1e0fab5cb112a4b6eb51eeb86c2ce05f347c",
+      "plik": "cb1acf2a81f5e2da.html"
+    },
+    {
+      "id": "doc-368",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,15",
+      "opis": "notowania historyczne WIG, strona 15",
+      "pobrano": "2026-11-18T15:04:40.879928Z",
+      "sha256": "c05cc6d5c226d18493b217164b41f0d8019b999d684d0722ea53e4e811e4a7be",
+      "plik": "c05cc6d5c226d184.html"
+    },
+    {
+      "id": "doc-369",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,16",
+      "opis": "notowania historyczne WIG, strona 16",
+      "pobrano": "2026-11-18T15:04:42.375896Z",
+      "sha256": "4497fad8dd24505ee95fd6d1bfc017b9df0726e780c514b3cb1c4fd102553768",
+      "plik": "4497fad8dd24505e.html"
+    },
+    {
+      "id": "doc-370",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,17",
+      "opis": "notowania historyczne WIG, strona 17",
+      "pobrano": "2026-11-18T15:04:43.813530Z",
+      "sha256": "b197d28ae83e2ec7403c00f64322e0745f8f303d1fdf3c53e2f2b3dc415a9cfc",
+      "plik": "b197d28ae83e2ec7.html"
+    },
+    {
+      "id": "doc-371",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,18",
+      "opis": "notowania historyczne WIG, strona 18",
+      "pobrano": "2026-11-18T15:04:45.271667Z",
+      "sha256": "dc16722081cd93fac78fa1654d51490afa512007883036d610c32851283db5ac",
+      "plik": "dc16722081cd93fa.html"
+    },
+    {
+      "id": "doc-372",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,19",
+      "opis": "notowania historyczne WIG, strona 19",
+      "pobrano": "2026-11-18T15:04:46.675618Z",
+      "sha256": "05e853981cec52a0a82ec979256939e3ad726d4563819fed051376c996edb92b",
+      "plik": "05e853981cec52a0.html"
+    },
+    {
+      "id": "doc-373",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,20",
+      "opis": "notowania historyczne WIG, strona 20",
+      "pobrano": "2026-11-18T15:04:48.098696Z",
+      "sha256": "d1bf60da78f4e029742c0638e014463331f07864da479f05b89d5205b50d83a7",
+      "plik": "d1bf60da78f4e029.html"
+    },
+    {
+      "id": "doc-374",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,21",
+      "opis": "notowania historyczne WIG, strona 21",
+      "pobrano": "2026-11-18T15:04:49.480700Z",
+      "sha256": "6b68ece2859a90474062895aa83670b5fd2fc67c7b8a90db3f05edf526a5e4ab",
+      "plik": "6b68ece2859a9047.html"
+    },
+    {
+      "id": "doc-375",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,22",
+      "opis": "notowania historyczne WIG, strona 22",
+      "pobrano": "2026-11-18T15:04:50.939188Z",
+      "sha256": "0a0a1697e01e55e2b02a9df4cdea77ed770e67141c3079daa594e3eee63bf7c2",
+      "plik": "0a0a1697e01e55e2.html"
+    },
+    {
+      "id": "doc-376",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,23",
+      "opis": "notowania historyczne WIG, strona 23",
+      "pobrano": "2026-11-18T15:04:52.385991Z",
+      "sha256": "0ff73ad5990d9dc9cc56308b231496b64eb266aeb3a00bc68f2c1b349889c180",
+      "plik": "0ff73ad5990d9dc9.html"
+    },
+    {
+      "id": "doc-377",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,24",
+      "opis": "notowania historyczne WIG, strona 24",
+      "pobrano": "2026-11-18T15:04:53.812968Z",
+      "sha256": "5847ab4e4f4a29b21897c9c90fe42b51a3aa515458b96c97d7936b8e21c4f39b",
+      "plik": "5847ab4e4f4a29b2.html"
+    },
+    {
+      "id": "doc-378",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,25",
+      "opis": "notowania historyczne WIG, strona 25",
+      "pobrano": "2026-11-18T15:04:55.262957Z",
+      "sha256": "ad23b6ecc1162593eee6252a14982f73e5d397bf336595f0d2f2375919ccacb6",
+      "plik": "ad23b6ecc1162593.html"
+    },
+    {
+      "id": "doc-379",
+      "typ": "strona",
+      "zrodlo": "Biznesradar",
+      "adres": "https://www.biznesradar.pl/notowania-historyczne/WIG,26",
+      "opis": "notowania historyczne WIG, strona 26",
+      "pobrano": "2026-11-18T15:04:56.810736Z",
+      "sha256": "d50b4c9db86db3f523506ea6ce461f874d4251ac1646d5904dc1f60c252e674a",
+      "plik": "d50b4c9db86db3f5.html"
+    },
+    {
+      "id": "doc-380",
+      "typ": "strona",
+      "zrodlo": "Yahoo Finance",
+      "adres": "https://query1.finance.yahoo.com/v8/finance/chart/CRI.WA?range=5y&interval=1d",
+      "opis": "kurs (kontrola)",
+      "pobrano": "2026-11-18T15:05:13.770724Z",
+      "sha256": "7e8681f88a44d84740c0d6397abb1a3d5c4f7dd8d63bdf9df9e50708c1e63364",
+      "plik": "7e8681f88a44d847.json"
+    }
+  ]
+}
